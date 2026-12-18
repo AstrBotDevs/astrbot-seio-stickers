@@ -1,7 +1,7 @@
 {
   "name": "astrbot-seio-stickers",
   "display_name": "AstrBot seio娘表情包",
-  "version": "2026.10",
+  "version": "2026.12",
   "description": "AstrBot seio娘 GIF 表情资源。",
   "stickers": [
     {
@@ -1655,6 +1655,272 @@
       "path": "stickers/236_锅(魔法2).gif",
       "size": 1392516,
       "sha256": "7f2b9886e14470c3c2841bca44acac9ff55d8390881c8ea8ae48d59c146f84a7"
+    },
+    {
+      "id": "237",
+      "name": "吃(姜饼)",
+      "path": "stickers/237_吃(姜饼).gif",
+      "size": 946660,
+      "sha256": "63290b2b67647976877854bd85126ea0462842e4cc18bdb18efd246d4b4dc84c"
+    },
+    {
+      "id": "238",
+      "name": "干杯(香槟)",
+      "path": "stickers/238_干杯(香槟).gif",
+      "size": 2345612,
+      "sha256": "816524170c269b00db1916b5d17f22ae0472a93693a9282de7069a4fb0209a0a"
+    },
+    {
+      "id": "239",
+      "name": "打扫",
+      "path": "stickers/239_打扫.gif",
+      "size": 1826948,
+      "sha256": "87c9861c967db43ecf8f014bd3ccae73cc26544131c021e45547d5f7afb3df01"
+    },
+    {
+      "id": "240",
+      "name": "扫帚",
+      "path": "stickers/240_扫帚.gif",
+      "size": 1694044,
+      "sha256": "680939d649c28056dec1631c081434a2bda63401cd98ed585bc381b3dceea456"
+    },
+    {
+      "id": "241",
+      "name": "捶打1",
+      "path": "stickers/241_捶打1.gif",
+      "size": 1360851,
+      "sha256": "5a7a601d36d0284eb28d59fe5c3fc9ab18f2332bee962b3b64736a6c3b8906e0"
+    },
+    {
+      "id": "242",
+      "name": "捶打(生气)",
+      "path": "stickers/242_捶打(生气).gif",
+      "size": 946033,
+      "sha256": "27363f968d48c2e38adc3aee5cc09c4bc10f3382ce1f2dbdfcbd5912ae007e3b"
+    },
+    {
+      "id": "243",
+      "name": "捶打(病娇)",
+      "path": "stickers/243_捶打(病娇).gif",
+      "size": 1146506,
+      "sha256": "db48e0e923cad7a14d0164d14b54a12b3cac2155454398ac8633734402afb137"
+    },
+    {
+      "id": "244",
+      "name": "揉(吉祥物)",
+      "path": "stickers/244_揉(吉祥物).gif",
+      "size": 1296388,
+      "sha256": "50f2b2a665978292e8357298090621e05c0168d7e80f6296bdffee0e59ea7970"
+    },
+    {
+      "id": "245",
+      "name": "敬礼(严肃)",
+      "path": "stickers/245_敬礼(严肃).gif",
+      "size": 1894003,
+      "sha256": "fc4af3c4f41784d532184d54a6ba3dbfefc202f1fe7be3fbee1c8c548f56631f"
+    },
+    {
+      "id": "246",
+      "name": "敬礼(慢速)",
+      "path": "stickers/246_敬礼(慢速).gif",
+      "size": 2749784,
+      "sha256": "9f2ca3dfa7cd9578f94236533edf2227f423dc27a57595d831bc6541ea0c7585"
+    },
+    {
+      "id": "247",
+      "name": "敬礼(活力)",
+      "path": "stickers/247_敬礼(活力).gif",
+      "size": 1895406,
+      "sha256": "b118dc99f7e6525771f87f8c21bb0250d17985f13ddd049785148cf6b79909b2"
+    },
+    {
+      "id": "248",
+      "name": "新年(横幅)",
+      "path": "stickers/248_新年(横幅).gif",
+      "size": 1896133,
+      "sha256": "f04fac6c106c1d20f6d8c91b3e7ff1a4cc3ba7eb9984271d64f13b173d6a14d0"
+    },
+    {
+      "id": "249",
+      "name": "烟花棒1",
+      "path": "stickers/249_烟花棒1.gif",
+      "size": 1793811,
+      "sha256": "f2158ee3b6cbe6fb3eafe4823b3a2292ce3b1f12ff4e51a9e991445f00fd6b65"
+    },
+    {
+      "id": "250",
+      "name": "礼物4",
+      "path": "stickers/250_礼物4.gif",
+      "size": 2064164,
+      "sha256": "a1a0c1554c71af5f891537f5439624d4098c8d6547285bd2c56aac0016482b34"
+    },
+    {
+      "id": "251",
+      "name": "礼物5",
+      "path": "stickers/251_礼物5.gif",
+      "size": 2831271,
+      "sha256": "d6a3d13e7aa54eeb780e3be4d44a71aeb73e9735dee20ddf2538974234746c34"
+    },
+    {
+      "id": "252",
+      "name": "祈祷1",
+      "path": "stickers/252_祈祷1.gif",
+      "size": 1683520,
+      "sha256": "cdf79aaeac8544fea32d700169be50b71c38bfddb42b598982d07263578c1c30"
+    },
+    {
+      "id": "253",
+      "name": "祈祷2",
+      "path": "stickers/253_祈祷2.gif",
+      "size": 1696609,
+      "sha256": "ee6bcbbaeb4d2a377ad3e6aacfda2c7c28910202ec57d77bf306fcb6ba8fcafa"
+    },
+    {
+      "id": "254",
+      "name": "祈祷(Cry1)",
+      "path": "stickers/254_祈祷(Cry1).gif",
+      "size": 1661121,
+      "sha256": "57dbfba2f9e2729cda86f363a101ea229bb93d1f007b2d7665c1e8ea5c1ff69c"
+    },
+    {
+      "id": "255",
+      "name": "祈祷(Cry2)",
+      "path": "stickers/255_祈祷(Cry2).gif",
+      "size": 716595,
+      "sha256": "3001274b082e56d475bfd12d613e672a13cdf7165af2756fdbc55cbce7bc3db1"
+    },
+    {
+      "id": "256",
+      "name": "祈祷(祝福1)",
+      "path": "stickers/256_祈祷(祝福1).gif",
+      "size": 909766,
+      "sha256": "51aaf832af73557f9128bec266aec8e84fada42f9a0d907094e77e9f5f84ecfd"
+    },
+    {
+      "id": "257",
+      "name": "祈祷(祝福2)",
+      "path": "stickers/257_祈祷(祝福2).gif",
+      "size": 1343783,
+      "sha256": "bed7145fb41adac177b0f1f613aa37fcf3a01de2d1859d39388a31cf5ec0ed14"
+    },
+    {
+      "id": "258",
+      "name": "穷(钱包1)",
+      "path": "stickers/258_穷(钱包1).gif",
+      "size": 1324522,
+      "sha256": "24a09725eae1dd73adee34b3dccc26810a6f1ed5928eb5f0a30339bbb77bd167"
+    },
+    {
+      "id": "259",
+      "name": "穷(钱包2)",
+      "path": "stickers/259_穷(钱包2).gif",
+      "size": 713964,
+      "sha256": "c97eb852f4e20aa7cb7cf5407efff1a70c10659f22197c02851da2f77179b8bb"
+    },
+    {
+      "id": "260",
+      "name": "穷(钱袋1)",
+      "path": "stickers/260_穷(钱袋1).gif",
+      "size": 1291710,
+      "sha256": "17b1bede0323beabf0fa13ba3872f12cb3d92de409a38081ce53dc5f0ea17a59"
+    },
+    {
+      "id": "261",
+      "name": "穷(钱袋2)",
+      "path": "stickers/261_穷(钱袋2).gif",
+      "size": 696648,
+      "sha256": "a87eda72dbecc464aea007124a75cfb185753b29720e0f06c5ee71566265c0d1"
+    },
+    {
+      "id": "262",
+      "name": "舒适(吉祥物)",
+      "path": "stickers/262_舒适(吉祥物).gif",
+      "size": 2210926,
+      "sha256": "186608c58661f427e304242a983004a4dce1ab4e4a7c70e75ae8468d165abfa3"
+    },
+    {
+      "id": "263",
+      "name": "舒适(姜饼)",
+      "path": "stickers/263_舒适(姜饼).gif",
+      "size": 1125954,
+      "sha256": "953379d5ff4e742b381830f2134b8cf53d6f0f032dd76f172d3be4d1efe00dd6"
+    },
+    {
+      "id": "264",
+      "name": "舒适(茶咖啡杯说教)",
+      "path": "stickers/264_舒适(茶咖啡杯说教).gif",
+      "size": 763502,
+      "sha256": "2ff9654b25ca7cb7200d33cf12ad7f888a980180a3c8c338a0b281edbee997e9"
+    },
+    {
+      "id": "265",
+      "name": "舒适(茶咖啡杯说话)",
+      "path": "stickers/265_舒适(茶咖啡杯说话).gif",
+      "size": 766128,
+      "sha256": "23018c668a4ca37aa215a143a8f8542d6f1b1f6e6442151fa7c8d784a67ab926"
+    },
+    {
+      "id": "266",
+      "name": "舒适(茶咖啡杯闲置)",
+      "path": "stickers/266_舒适(茶咖啡杯闲置).gif",
+      "size": 2276485,
+      "sha256": "b4a3ad3dad1f37f64653486b85f514380990a2fd89a18794adf87cb68b098350"
+    },
+    {
+      "id": "267",
+      "name": "舒适(马克杯说教)",
+      "path": "stickers/267_舒适(马克杯说教).gif",
+      "size": 756038,
+      "sha256": "ac03aa0a7bafd599b0e63cbb35a4da8555d87f3e901d34670570b7ee6cc2f05c"
+    },
+    {
+      "id": "268",
+      "name": "舒适(马克杯说话)",
+      "path": "stickers/268_舒适(马克杯说话).gif",
+      "size": 749831,
+      "sha256": "2ccba5a4cc25b8f1ddde1a7f8596b7cbb1319365a294c0e2511793d7dfac77a5"
+    },
+    {
+      "id": "269",
+      "name": "舒适(马克杯闲置)",
+      "path": "stickers/269_舒适(马克杯闲置).gif",
+      "size": 2264797,
+      "sha256": "008daa35545b8c88b48f0e877d65940e1e85dbcbfb64c44f2fe1d6ecc42dc9ba"
+    },
+    {
+      "id": "270",
+      "name": "难闻1",
+      "path": "stickers/270_难闻1.gif",
+      "size": 1354413,
+      "sha256": "2df4003b9d5ce1f83274d611e5d11b07ac05eee2fc614570b392317a6f30fd28"
+    },
+    {
+      "id": "271",
+      "name": "难闻2",
+      "path": "stickers/271_难闻2.gif",
+      "size": 1655546,
+      "sha256": "8740268089e67b63c0d8f58b9eb994400aef8b3e4055e9d70b0fa0da44ae0014"
+    },
+    {
+      "id": "272",
+      "name": "鼓掌1",
+      "path": "stickers/272_鼓掌1.gif",
+      "size": 894507,
+      "sha256": "3cbd2b7c1a9dbe192a58475843dba0179e405aac710bede05222cc4110b73816"
+    },
+    {
+      "id": "273",
+      "name": "鼓掌2",
+      "path": "stickers/273_鼓掌2.gif",
+      "size": 437823,
+      "sha256": "b52c6b8fbfdd7b4009d33157babb1d0a950e8f518581c892098a2c5202ead1ad"
+    },
+    {
+      "id": "274",
+      "name": "鼓掌3",
+      "path": "stickers/274_鼓掌3.gif",
+      "size": 1106293,
+      "sha256": "7dc56f9af1510c05b1046f235f3ac605f3871e0d657b7575ca290f0df140cc25"
     }
   ]
 }

@@ -1,0 +1,35 @@
+name: Check compressed GIFs
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/check-gifs.yml"
+      - ".github/workflows/release-assets.yml"
+      - "scripts/**"
+      - "stickers/*.gif"
+      - "manifest.json"
+
+permissions:
+  contents: read
+
+jobs:
+  check-gifs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install GIF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gifsicle
+          python3 -m pip install -r scripts/requirements.txt
+      - name: Check GIF compression and source manifest
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          python3 scripts/generate_manifest.py --check
+      - name: Build and compare both GIF archives
+        run: |
+          python3 scripts/build_release_assets.py --target gif-optimized --target gif-240-500k --jobs 2
+          python3 scripts/verify_release_assets.py --deep --require-all-gifs

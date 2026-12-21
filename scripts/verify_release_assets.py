@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import subprocess
 import sys
@@ -15,8 +16,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUTPUT_DIR = ROOT / "dist" / "release"
 TELEGRAM_MAX_BYTES = 256 * 1024
-CUSTOM_GIF_MAX_BYTES = 500_000
-CUSTOM_GIF_SIZE = 240
 
 
 def log(message: str) -> None:
@@ -55,22 +54,73 @@ def ffprobe(path: Path) -> dict:
     return json.loads(result.stdout)
 
 
+def validate_gifs(archive: zipfile.ZipFile, stickers: list[dict], custom: bool, deep: bool) -> None:
+    if __package__:
+        from . import gif_assets
+    else:
+        import gif_assets
+
+    total_frames = 0
+    for index, item in enumerate(stickers, 1):
+        name = item["path"]
+        source = ROOT / "stickers" / Path(name).name
+        size = archive.getinfo(name).file_size
+        if size != item["size"]:
+            raise ValueError(f"{name}: size does not match manifest")
+        if custom and size > gif_assets.CUSTOM_GIF_MAX_BYTES:
+            raise ValueError(f"{name}: over 500,000 bytes")
+        if not deep:
+            continue
+        if not custom and size > source.stat().st_size:
+            raise ValueError(f"{name}: larger than original")
+        data = archive.read(name)
+        if hashlib.sha256(data).hexdigest() != item["sha256"]:
+            raise ValueError(f"{name}: SHA-256 does not match manifest")
+        content_size = item.get("content_size", gif_assets.CUSTOM_GIF_SIZE) if custom else None
+        if custom and (
+            not isinstance(content_size, int) or content_size not in gif_assets.CONTENT_SIZES
+        ):
+            raise ValueError(f"{name}: invalid content size {content_size!r}")
+        total_frames += gif_assets.validate_gif(source, data, content_size)
+        if index == len(stickers) or index % 25 == 0:
+            log(f"deep checked {index}/{len(stickers)} GIFs ({total_frames} frames)")
+
+
+def require_complete_gifs(output_dir: Path) -> None:
+    """A release must contain both GIF targets and the complete source list."""
+    source = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+    expected = [(item["id"], item["path"]) for item in source["stickers"]]
+    for target in ("gif-optimized", "gif-240-500k"):
+        path = output_dir / f"{source['name']}-{target}.zip"
+        if not path.is_file():
+            raise ValueError(f"{path.name}: missing GIF archive")
+        with zipfile.ZipFile(path) as archive:
+            manifest = read_manifest(archive)
+            actual = [(item["id"], item["path"]) for item in manifest["stickers"]]
+            if manifest["format"] != target or actual != expected:
+                raise ValueError(f"{path.name}: GIF manifest does not match the source list")
+
+
 def validate_zip(path: Path, deep: bool) -> None:
     log(f"checking {display_path(path)}")
     with zipfile.ZipFile(path) as zip_file:
-        zip_file.testzip()
+        bad_file = zip_file.testzip()
+        if bad_file is not None:
+            raise ValueError(f"{path.name}: corrupt ZIP member {bad_file}")
         manifest = read_manifest(zip_file)
         stickers = manifest.get("stickers")
         if not isinstance(stickers, list):
             raise ValueError(f"{path.name}: stickers must be a list")
 
-        file_names = {
+        file_names = [
             info.filename
             for info in zip_file.infolist()
             if not info.is_dir() and info.filename.startswith("stickers/")
-        }
+        ]
         manifest_paths = {item["path"] for item in stickers}
-        if file_names != manifest_paths:
+        if len(file_names) != len(stickers) or len(manifest_paths) != len(stickers):
+            raise ValueError(f"{path.name}: missing or duplicate sticker entries")
+        if set(file_names) != manifest_paths:
             raise ValueError(f"{path.name}: manifest paths do not match ZIP contents")
 
         ids = [int(item["id"]) for item in stickers]
@@ -108,26 +158,8 @@ def validate_zip(path: Path, deep: bool) -> None:
                         if index == 1 or index == len(stickers) or index % 25 == 0:
                             log(f"{path.name}: deep checked {index}/{len(stickers)}")
 
-        if "gif-240-500k" in path.name:
-            log(f"{path.name}: checking 240x240 GIF size limits")
-            for item in stickers:
-                if item["size"] > CUSTOM_GIF_MAX_BYTES:
-                    raise ValueError(f"{path.name}: {item['path']} is over 500 KB")
-            if deep:
-                log(f"{path.name}: deep-checking GIF dimensions")
-                with tempfile.TemporaryDirectory(prefix="verify-gif-240-500k-") as temp_dir:
-                    temp_root = Path(temp_dir)
-                    for index, item in enumerate(stickers, start=1):
-                        output_path = temp_root / Path(item["path"]).name
-                        output_path.write_bytes(zip_file.read(item["path"]))
-                        metadata = ffprobe(output_path)
-                        stream = metadata["streams"][0]
-                        width = int(stream["width"])
-                        height = int(stream["height"])
-                        if width != CUSTOM_GIF_SIZE or height != CUSTOM_GIF_SIZE:
-                            raise ValueError(f"{item['path']}: dimensions are not 240x240")
-                        if index == 1 or index == len(stickers) or index % 25 == 0:
-                            log(f"{path.name}: deep checked {index}/{len(stickers)}")
+        if "gif-240-500k" in path.name or "gif-optimized" in path.name:
+            validate_gifs(zip_file, stickers, "gif-240-500k" in path.name, deep)
 
 
 def display_path(path: Path) -> str:
@@ -143,7 +175,12 @@ def main() -> int:
     parser.add_argument(
         "--deep",
         action="store_true",
-        help="use ffprobe for Telegram WebM technical checks",
+        help="check Telegram WebM metadata and compare compressed GIF frames with the sources",
+    )
+    parser.add_argument(
+        "--require-all-gifs",
+        action="store_true",
+        help="require both compressed GIF archives and every source sticker",
     )
     args = parser.parse_args()
 
@@ -152,6 +189,8 @@ def main() -> int:
         print(f"no ZIP files found in {args.output_dir}", file=sys.stderr)
         return 1
 
+    if args.require_all_gifs:
+        require_complete_gifs(args.output_dir)
     for path in zip_paths:
         validate_zip(path, args.deep)
         log(f"ok {display_path(path)}")

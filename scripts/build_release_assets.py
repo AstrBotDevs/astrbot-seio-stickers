@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import hashlib
+import importlib.util
 import json
 import os
 import re
@@ -25,8 +26,6 @@ DEFAULT_WORK_DIR = ROOT / "dist" / "work"
 STICKER_RE = re.compile(r"^(?P<id>\d{3})_(?P<name>.+)\.gif$")
 PROJECT_NAME = "astrbot-seio-stickers"
 TELEGRAM_MAX_BYTES = 256 * 1024
-CUSTOM_GIF_MAX_BYTES = 500_000
-CUSTOM_GIF_SIZE = 240
 
 
 @dataclass(frozen=True)
@@ -130,11 +129,14 @@ def ffmpeg_supports_webp() -> bool:
 
 def require_tools(targets: set[str]) -> None:
     missing = []
-    needs_ffmpeg = {"gif-optimized", "gif-240-500k", "webm", "telegram-webm"} & targets
+    needs_ffmpeg = {"webm", "telegram-webm"} & targets
     if needs_ffmpeg and not tool_path("ffmpeg"):
         missing.append("ffmpeg")
-    if "gif-240-500k" in targets and not tool_path("gifsicle"):
-        missing.append("gifsicle")
+    if {"gif-optimized", "gif-240-500k"} & targets:
+        if not tool_path("gifsicle"):
+            missing.append("gifsicle")
+        if importlib.util.find_spec("PIL") is None:
+            missing.append("Pillow (pip install -r scripts/requirements.txt)")
     if "webp" in targets and not tool_path("gif2webp") and not ffmpeg_supports_webp():
         missing.append("gif2webp or FFmpeg with libwebp_anim")
 
@@ -167,237 +169,6 @@ def sticker_info(path: Path) -> tuple[str, str]:
 def output_name(input_path: Path, extension: str) -> str:
     sticker_id, name = sticker_info(input_path)
     return f"{sticker_id}_{name}{extension}"
-
-
-def ffmpeg_gif_optimized(input_path: Path, output_path: Path) -> None:
-    run(
-        [
-            "ffmpeg",
-            "-hide_banner",
-            "-loglevel",
-            "error",
-            "-y",
-            "-i",
-            str(input_path),
-            "-loop",
-            "0",
-            "-filter_complex",
-            "fps=15,split[s0][s1];[s0]palettegen=max_colors=160[p];"
-            "[s1][p]paletteuse=dither=bayer:bayer_scale=5",
-            str(output_path),
-        ]
-    )
-
-
-def convert_gif_optimized(input_path: Path, output_path: Path) -> None:
-    gifsicle = tool_path("gifsicle")
-    if gifsicle:
-        run(
-            [
-                gifsicle,
-                "-O3",
-                "--lossy=35",
-                "--colors",
-                "192",
-                str(input_path),
-                "-o",
-                str(output_path),
-            ]
-        )
-        return
-
-    ffmpeg_gif_optimized(input_path, output_path)
-
-
-def custom_gif_filter(frame_rate: int | None, colors: int) -> str:
-    filters = []
-    if frame_rate is not None:
-        filters.append(f"fps={frame_rate}")
-    filters.extend(
-        [
-            "format=rgba",
-            f"scale={CUSTOM_GIF_SIZE}:{CUSTOM_GIF_SIZE}:"
-            "force_original_aspect_ratio=decrease:flags=lanczos",
-            f"pad={CUSTOM_GIF_SIZE}:{CUSTOM_GIF_SIZE}:(ow-iw)/2:(oh-ih)/2:color=0x00000000",
-            "split[s0][s1]",
-        ]
-    )
-    return (
-        ",".join(filters)
-        + f";[s0]palettegen=max_colors={colors}:reserve_transparent=on:"
-        + "transparency_color=black:stats_mode=diff[p];"
-        + "[s1][p]paletteuse=dither=sierra2_4a:"
-        + "diff_mode=rectangle:alpha_threshold=1"
-    )
-
-
-def ffmpeg_custom_gif(
-    input_path: Path,
-    output_path: Path,
-    frame_rate: int | None,
-    colors: int,
-) -> None:
-    run(
-        [
-            "ffmpeg",
-            "-hide_banner",
-            "-loglevel",
-            "error",
-            "-y",
-            "-i",
-            str(input_path),
-            "-loop",
-            "0",
-            "-filter_complex",
-            custom_gif_filter(frame_rate, colors),
-            str(output_path),
-        ]
-    )
-
-
-def gifsicle_optimize(input_path: Path, output_path: Path, lossy: int | None = None) -> None:
-    gifsicle = tool_path("gifsicle")
-    if not gifsicle:
-        shutil.copy2(input_path, output_path)
-        return
-
-    command = [gifsicle, "--careful", "-O3", "-Okeep-empty"]
-    if lossy is not None and lossy > 0:
-        command.append(f"--lossy={lossy}")
-    command.extend([str(input_path), "-o", str(output_path)])
-    run(command)
-
-
-def gifsicle_resize_custom(input_path: Path, output_path: Path) -> None:
-    gifsicle = tool_path("gifsicle")
-    if not gifsicle:
-        raise RuntimeError("gifsicle is not available")
-
-    run(
-        [
-            gifsicle,
-            "--careful",
-            "-O3",
-            "-Okeep-empty",
-            "--resize",
-            f"{CUSTOM_GIF_SIZE}x{CUSTOM_GIF_SIZE}",
-            "--resize-method",
-            "lanczos3",
-            str(input_path),
-            "-o",
-            str(output_path),
-        ]
-    )
-
-
-def gifsicle_recompress_custom(
-    input_path: Path,
-    output_path: Path,
-    colors: int,
-) -> None:
-    gifsicle = tool_path("gifsicle")
-    if not gifsicle:
-        raise RuntimeError("gifsicle is not available")
-
-    command = [gifsicle, "--careful", "-O3", "-Okeep-empty"]
-    if colors < 256:
-        command.extend(["--colors", str(colors)])
-    command.extend([str(input_path), "-o", str(output_path)])
-    run(command)
-
-
-def convert_custom_gif(input_path: Path, output_path: Path) -> None:
-    gifsicle_candidates: tuple[int, ...] = (
-        256,
-        224,
-        192,
-        160,
-        128,
-        96,
-        64,
-        48,
-        32,
-    )
-    ffmpeg_candidates: list[tuple[int | None, int, tuple[int, ...]]] = [
-        *((None, colors, (0,)) for colors in (256, 192, 160, 128, 96, 64, 48, 32, 24, 16)),
-        *((30, colors, (0,)) for colors in (160, 128, 96, 64, 48, 32, 24, 16)),
-        *((25, colors, (0,)) for colors in (128, 96, 64, 48, 32, 24, 16)),
-        *((20, colors, (0,)) for colors in (96, 64, 48, 32, 24, 16)),
-        *((15, colors, (0,)) for colors in (64, 48, 32, 24, 16)),
-        *((12, colors, (0,)) for colors in (48, 32, 24, 16)),
-        *((10, colors, (0,)) for colors in (32, 24, 16)),
-        *((8, colors, (0,)) for colors in (24, 16)),
-        *((6, colors, (0,)) for colors in (16,)),
-    ]
-
-    best_path: Path | None = None
-    best_size: int | None = None
-
-    with tempfile.TemporaryDirectory(prefix="gif-240-500k-", dir=output_path.parent) as temp_dir:
-        temp_root = Path(temp_dir)
-        gifsicle_base = temp_root / f"{output_path.stem}.gifsicle-base.gif"
-        if tool_path("gifsicle"):
-            gifsicle_resize_custom(input_path, gifsicle_base)
-            for colors in gifsicle_candidates:
-                candidate_path = temp_root / (
-                    f"{output_path.stem}.keepfps.{colors}c.gif"
-                )
-                gifsicle_recompress_custom(gifsicle_base, candidate_path, colors)
-                size = candidate_path.stat().st_size
-
-                if size <= CUSTOM_GIF_MAX_BYTES:
-                    shutil.copy2(candidate_path, output_path)
-                    log(
-                        f"gif-240-500k: {input_path.name}: keep frames, "
-                        f"{colors} colors, lossless ({human_size(size)})"
-                    )
-                    return
-
-                if best_size is None or size < best_size:
-                    if best_path is not None:
-                        best_path.unlink(missing_ok=True)
-                    best_path = candidate_path
-                    best_size = size
-                else:
-                    candidate_path.unlink(missing_ok=True)
-
-        for frame_rate, colors, lossy_levels in ffmpeg_candidates:
-            candidate_path = temp_root / f"{output_path.stem}.{frame_rate or 'keep'}fps.{colors}c.gif"
-            ffmpeg_custom_gif(input_path, candidate_path, frame_rate, colors)
-
-            for lossy in lossy_levels:
-                optimized_path = temp_root / f"{candidate_path.stem}.lossy{lossy}.opt.gif"
-                gifsicle_optimize(candidate_path, optimized_path, lossy=lossy)
-                size = optimized_path.stat().st_size
-
-                if size <= CUSTOM_GIF_MAX_BYTES:
-                    shutil.copy2(optimized_path, output_path)
-                    frame_label = "keep frames" if frame_rate is None else f"{frame_rate} fps"
-                    quality_label = "lossless" if lossy == 0 else f"lossy {lossy}"
-                    log(
-                        f"gif-240-500k: {input_path.name}: fallback {frame_label}, "
-                        f"{colors} colors, {quality_label} ({human_size(size)})"
-                    )
-                    return
-
-                if best_size is None or size < best_size:
-                    if best_path is not None:
-                        best_path.unlink(missing_ok=True)
-                    best_path = optimized_path
-                    best_size = size
-                else:
-                    optimized_path.unlink(missing_ok=True)
-
-            candidate_path.unlink(missing_ok=True)
-
-        assert best_path is not None
-        shutil.copy2(best_path, output_path)
-
-    if output_path.stat().st_size > CUSTOM_GIF_MAX_BYTES:
-        raise RuntimeError(
-            f"{output_path.name} is {output_path.stat().st_size} bytes, "
-            f"over custom GIF limit {CUSTOM_GIF_MAX_BYTES}"
-        )
 
 
 def convert_webm(input_path: Path, output_path: Path) -> None:
@@ -556,12 +327,25 @@ def convert_one(
     stickers_dir.mkdir(parents=True, exist_ok=True)
     output_path = stickers_dir / output_name(input_path, target.extension)
 
+    extra = {}
     if target.key == "gif":
         shutil.copy2(input_path, output_path)
-    elif target.key == "gif-optimized":
-        convert_gif_optimized(input_path, output_path)
-    elif target.key == "gif-240-500k":
-        convert_custom_gif(input_path, output_path)
+    elif target.key in {"gif-optimized", "gif-240-500k"}:
+        if __package__:
+            from . import gif_assets
+        else:
+            import gif_assets
+
+        if target.key == "gif-optimized":
+            gif_assets.convert_gif_optimized(input_path, output_path)
+        else:
+            result = gif_assets.convert_custom_gif(input_path, output_path)
+            extra["content_size"] = result.content_size
+            log(
+                f"{target.key}: {input_path.name}: {result.content_size}px content, "
+                f"{result.colors}-entry palette, {result.smoothing} smoothing pass(es), "
+                f"RGB MAE {result.error:.2f}, {len(result.data)} bytes"
+            )
     elif target.key == "webm":
         convert_webm(input_path, output_path)
     elif target.key == "webp":
@@ -578,6 +362,7 @@ def convert_one(
         "path": output_path.relative_to(output_dir).as_posix(),
         "size": output_path.stat().st_size,
         "sha256": sha256_file(output_path),
+        **extra,
     }
 
 

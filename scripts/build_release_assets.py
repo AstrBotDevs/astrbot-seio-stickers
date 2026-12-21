@@ -341,8 +341,12 @@ def convert_one(
         else:
             result = gif_assets.convert_custom_gif(input_path, output_path)
             extra["content_size"] = result.content_size
+            timing = "all frames"
+            if result.sampled_frames is not None:
+                extra["sampled_frames"] = result.sampled_frames
+                timing = f"{result.sampled_frames} sampled frames"
             log(
-                f"{target.key}: {input_path.name}: {result.content_size}px content, "
+                f"{target.key}: {input_path.name}: {timing}, {result.content_size}px content, "
                 f"{result.colors}-entry palette, {result.smoothing} smoothing pass(es), "
                 f"RGB MAE {result.error:.2f}, {len(result.data)} bytes"
             )

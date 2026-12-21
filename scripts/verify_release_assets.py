@@ -81,7 +81,8 @@ def validate_gifs(archive: zipfile.ZipFile, stickers: list[dict], custom: bool, 
             not isinstance(content_size, int) or content_size not in gif_assets.CONTENT_SIZES
         ):
             raise ValueError(f"{name}: invalid content size {content_size!r}")
-        total_frames += gif_assets.validate_gif(source, data, content_size)
+        sampled = item.get("sampled_frames") if custom else None
+        total_frames += gif_assets.validate_gif(source, data, content_size, sampled)
         if index == len(stickers) or index % 25 == 0:
             log(f"deep checked {index}/{len(stickers)} GIFs ({total_frames} frames)")
 

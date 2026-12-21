@@ -6,7 +6,7 @@ import subprocess
 from dataclasses import dataclass
 from io import BytesIO
 from itertools import zip_longest
-from math import dist, isqrt, log2
+from math import ceil, dist, isqrt, log2
 from pathlib import Path
 from statistics import median
 
@@ -16,6 +16,9 @@ from PIL import GifImagePlugin, Image, ImageChops, ImageFilter, ImageOps, ImageS
 CUSTOM_GIF_MAX_BYTES = 500_000
 CUSTOM_GIF_SIZE = 240
 CONTENT_SIZES = tuple(range(CUSTOM_GIF_SIZE, 159, -8))
+MIN_SAMPLED_FRAMES = 60
+MAX_SAMPLED_FRAMES = 80
+MAX_SAMPLE_DELAY_MS = 60
 OPTIMIZED_CHANNEL_ERROR = 1
 # Estimated bits saved per one-level channel change required for a merge.
 MIN_BITS_PER_CHANGE = 0.6
@@ -117,6 +120,21 @@ def resize_frame(frame: Image.Image, size: int) -> Image.Image:
     return ImageOps.pad(frame.convert("RGBA"), (size, size), Image.Resampling.BICUBIC)
 
 
+def sample_counts(delays: list[int]) -> list[int]:
+    """Only resample long, fast, constant-rate clips. Leave pauses intact."""
+    n = len(delays)
+    if n <= MAX_SAMPLED_FRAMES or len(set(delays)) != 1 or delays[0] not in (20, 30, 40):
+        return []
+    duration = sum(delays)
+    # Keep more than half the frames so midpoint sampling preserves both
+    # endpoints and never skips two successive source frames.
+    minimum = max(MIN_SAMPLED_FRAMES, n // 2 + 1, ceil(duration / MAX_SAMPLE_DELAY_MS))
+    counts = {(duration * fps + 500) // 1000 for fps in (27, 24, 22, 20, 18)}
+    counts.add(MAX_SAMPLED_FRAMES)
+    choices = [c for c in counts if minimum < c <= MAX_SAMPLED_FRAMES]
+    return sorted(choices, reverse=True) + [minimum]
+
+
 @dataclass
 class Animation:
     frames: list[Image.Image]
@@ -132,6 +150,18 @@ class Animation:
                 frames.append(resize_frame(frame, size))
                 delays.append(frame.info.get("duration", 0))
         return cls(frames, delays, loop)
+
+    def sampled(self, count: int) -> Animation:
+        if count not in sample_counts(self.delays):
+            raise ValueError(f"invalid sampled frame count: {count}")
+        # Take the source frame at each ideal interval's midpoint. Round
+        # cumulative boundaries in GIF ticks (10 ms) to avoid timing drift.
+        n = len(self.frames)
+        frames = [self.frames[(2 * i + 1) * n // (2 * count)] for i in range(count)]
+        ticks = sum(self.delays) // 10
+        ends = [(i * ticks + count // 2) // count for i in range(count + 1)]
+        delays = [10 * (b - a) for a, b in zip(ends, ends[1:])]
+        return Animation(frames, delays, self.loop)
 
     def samples(self) -> Image.Image:
         # Short animations need a denser grid to capture rare colors. Aim for
@@ -261,20 +291,23 @@ class Candidate:
     colors: int
     smoothing: int
     error: float
+    sampled_frames: int | None = None
 
 
 def best_fit(animation: Animation, size: int) -> Candidate | None:
     sample = animation.samples()
     best = None
 
-    def attempt(colors: int, smoothing: int = 0, flat: bool = False) -> bool:
+    def attempt(
+        colors: int, smoothing: int = 0, flat: bool = False, clip: Animation = animation
+    ) -> bool:
         nonlocal best
-        data = encode(animation, sample, colors, smoothing, flat)
+        data = encode(clip, sample, colors, smoothing, flat)
         if len(data) > CUSTOM_GIF_MAX_BYTES:
             return False
         # Score actual decoded pixels, not palette size or compressed bytes.
         with Image.open(BytesIO(data)) as gif:
-            frames = zip(animation.frames, ImageSequence.Iterator(gif), strict=True)
+            frames = zip(clip.frames, ImageSequence.Iterator(gif), strict=True)
             errors = [
                 custom_frame_error(expected, actual, f"candidate frame {i}")
                 for i, (expected, actual) in enumerate(frames, 1)
@@ -282,7 +315,8 @@ def best_fit(animation: Animation, size: int) -> Candidate | None:
         if max(errors) <= CUSTOM_MAX_MAE:
             error = sum(errors) / len(errors)
             if best is None or error < best.error:
-                best = Candidate(data, size, colors, smoothing, error)
+                sampled = len(clip.frames) if clip is not animation else None
+                best = Candidate(data, size, colors, smoothing, error, sampled)
         return True
 
     if size == CUSTOM_GIF_SIZE:
@@ -301,6 +335,22 @@ def best_fit(animation: Animation, size: int) -> Candidate | None:
         if best is not None:
             return best
 
+        # Spend fewer frames before resorting to smoothing or padding. Keep
+        # full resolution and at least 32 palette entries on this path.
+        counts = sample_counts(animation.delays)
+        if counts:
+            attempt(32, flat=True)
+            if best is not None:
+                return best
+        for count in counts:
+            clip = animation.sampled(count)
+            for flat in (True, False):
+                for colors in (32, 40, 48, 64, 80):
+                    if not attempt(colors, flat=flat, clip=clip):
+                        break
+            if best is not None:
+                return best
+
     # Probe a compact setting before spending time refining this resolution.
     if not attempt(24, 2, flat=True):
         return None
@@ -318,8 +368,7 @@ def best_fit(animation: Animation, size: int) -> Candidate | None:
 
 
 def convert_custom_gif(source: Path, output: Path) -> Candidate:
-    # Only exceptionally long animations need a smaller centered drawing.
-    # Never drop frames or distort the timeline to satisfy the byte cap.
+    # A smaller centered drawing is the last resort. It keeps all frames.
     for size in CONTENT_SIZES:
         candidate = best_fit(Animation.read(source, size), size)
         if candidate is not None:
@@ -327,28 +376,45 @@ def convert_custom_gif(source: Path, output: Path) -> Candidate:
             return candidate
     raise RuntimeError(
         f"{source.name}: cannot meet {CUSTOM_GIF_MAX_BYTES} bytes "
-        f"with all frames and RGB error <= {CUSTOM_MAX_MAE}"
+        f"within the timing limits and RGB error <= {CUSTOM_MAX_MAE}"
     )
 
 
-def validate_gif(source: Path, data: bytes, content_size: int | None) -> int:
+def validate_gif(
+    source: Path, data: bytes, content_size: int | None, sampled_frames: int | None = None
+) -> int:
     """Compare the final decoded animation with the original, frame by frame."""
     with Image.open(source) as original, Image.open(BytesIO(data)) as result:
         if result.format != "GIF":
             raise ValueError(f"{source.name}: expected GIF")
         canvas = CUSTOM_GIF_SIZE
+        if sampled_frames is not None and (
+            content_size != canvas or type(sampled_frames) is not int
+        ):
+            raise ValueError(f"{source.name}: invalid sampled frame count or content size")
         expected_size = original.size if content_size is None else (canvas, canvas)
         if result.size != expected_size:
             raise ValueError(f"{source.name}: expected {expected_size}, got {result.size}")
         if original.info.get("loop") != result.info.get("loop"):
             raise ValueError(f"{source.name}: loop count changed")
 
-        frames = zip_longest(ImageSequence.Iterator(original), ImageSequence.Iterator(result))
-        for index, (reference, frame) in enumerate(frames, 1):
+        if sampled_frames is not None:
+            try:
+                sampled = Animation.read(source, canvas).sampled(sampled_frames)
+            except ValueError as exc:
+                raise ValueError(f"{source.name}: {exc}") from exc
+            references = zip(sampled.frames, sampled.delays, strict=True)
+        else:
+            references = (
+                (frame, frame.info.get("duration", 0)) for frame in ImageSequence.Iterator(original)
+            )
+        frames = zip_longest(references, ImageSequence.Iterator(result))
+        for index, (entry, frame) in enumerate(frames, 1):
             label = f"{source.name} frame {index}"
-            if reference is None or frame is None:
+            if entry is None or frame is None:
                 raise ValueError(f"{label}: frame count changed")
-            if reference.info.get("duration", 0) != frame.info.get("duration", 0):
+            reference, delay = entry
+            if delay != frame.info.get("duration", 0):
                 raise ValueError(f"{label}: frame duration changed")
 
             if content_size is None:
@@ -362,7 +428,11 @@ def validate_gif(source: Path, data: bytes, content_size: int | None) -> int:
                 if max(high for _, high in extrema[:3]) > OPTIMIZED_CHANNEL_ERROR:
                     raise ValueError(f"{label}: optimized RGB channel error exceeds limit")
             else:
-                expected = resize_frame(reference, content_size)
+                expected = (
+                    reference
+                    if sampled_frames is not None
+                    else resize_frame(reference, content_size)
+                )
                 error = custom_frame_error(expected, frame, label)
                 if error > CUSTOM_MAX_MAE:
                     raise ValueError(f"{label}: RGB MAE {error:.2f} exceeds {CUSTOM_MAX_MAE}")

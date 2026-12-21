@@ -147,6 +147,87 @@ class GifTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "transparency"):
             gif_assets.validate_gif(self.source, data, 240)
 
+    def test_sampling_preserves_endpoints_time_and_even_motion(self):
+        self.assertEqual(gif_assets.sample_counts([30] * 111), [80, 73, 67, 60])
+        for n in (81, 88, 111, 132, 200):
+            for delay in (20, 30, 40):
+                original = gif_assets.Animation(list(range(n)), [delay] * n, 3)
+                for count in gif_assets.sample_counts(original.delays):
+                    with self.subTest(n=n, delay=delay, count=count):
+                        clip = original.sampled(count)
+                        self.assertEqual((clip.frames[0], clip.frames[-1]), (0, n - 1))
+                        self.assertEqual(len(clip.frames), count)
+                        self.assertEqual(len(clip.delays), count)
+                        self.assertEqual(clip.loop, 3)
+                        self.assertEqual(sum(clip.delays), n * delay)
+                        for a, b in zip(clip.frames, clip.frames[1:]):
+                            self.assertIn(b - a, (1, 2))
+                        elapsed = 0
+                        for i, ms in enumerate(clip.delays, 1):
+                            elapsed += ms
+                            self.assertIn(ms, (20, 30, 40, 50, 60))
+                            self.assertLessEqual(abs(elapsed - i * n * delay / count), 5)
+
+    def test_short_slow_or_variable_rate_clips_are_never_sampled(self):
+        for delays in ([30] * 80, [50] * 111, [30] * 110 + [90], [0] * 111):
+            self.assertEqual(gif_assets.sample_counts(delays), [])
+
+    def test_long_clip_keeps_all_frames_when_it_fits(self):
+        self.source.write_bytes(animation(delays=[30] * 111))
+        result = gif_assets.convert_custom_gif(self.source, self.output)
+        self.assertIsNone(result.sampled_frames)
+        self.assertEqual(gif_assets.validate_gif(self.source, result.data, 240), 111)
+
+    def test_sampled_release_uses_full_canvas_and_checks_the_declared_schedule(self):
+        self.source.write_bytes(animation(delays=[30] * 111))
+        encode = gif_assets.encode
+
+        def limited(clip, sample, colors, smoothing, flat):
+            if len(clip.frames) > 67 or colors > 32:
+                return bytes(gif_assets.CUSTOM_GIF_MAX_BYTES + 1)
+            return encode(clip, sample, colors, smoothing, flat)
+
+        root = self.source.parent
+        target = build_release_assets.TARGETS["gif-240-500k"]
+        with patch.object(gif_assets, "encode", side_effect=limited):
+            item = build_release_assets.convert_one(target, self.source, root / "out", True)
+        self.assertEqual((item["content_size"], item["sampled_frames"]), (240, 67))
+        data = (root / "out" / item["path"]).read_bytes()
+        self.assertEqual(gif_assets.validate_gif(self.source, data, 240, 67), 67)
+        with self.assertRaisesRegex(ValueError, "duration|frame count"):
+            gif_assets.validate_gif(self.source, data, 240)
+        for size, count in ((240, 40), (240, 67.0), (240, True), (200, 67), (None, 67)):
+            with (
+                self.subTest(size=size, count=count),
+                self.assertRaisesRegex(ValueError, "invalid sampled"),
+            ):
+                gif_assets.validate_gif(self.source, data, size, count)
+        with (
+            zipfile.ZipFile(BytesIO(), "w") as archive,
+            patch.object(verify_release_assets, "ROOT", root),
+        ):
+            (root / "stickers").mkdir()
+            (root / item["path"]).write_bytes(self.source.read_bytes())
+            archive.writestr(item["path"], data)
+            verify_release_assets.validate_gifs(archive, [item], custom=True, deep=True)
+            item["sampled_frames"] = 80
+            with self.assertRaisesRegex(ValueError, "duration|frame count"):
+                verify_release_assets.validate_gifs(archive, [item], custom=True, deep=True)
+
+    def test_sampled_frames_must_match_the_source_even_when_duration_is_correct(self):
+        self.source.write_bytes(animation(delays=[30] * 111))
+        original = gif_assets.Animation.read(self.source, 240)
+        sample = original.samples()
+        clip = original.sampled(67)
+        clip.delays[0] -= 10
+        clip.delays[1] += 10
+        with self.assertRaisesRegex(ValueError, "duration"):
+            gif_assets.validate_gif(self.source, gif_assets.encode(clip, sample, 32, 0), 240, 67)
+        clip = original.sampled(67)
+        clip.frames[0] = clip.frames[-1]
+        with self.assertRaisesRegex(ValueError, "transparency"):
+            gif_assets.validate_gif(self.source, gif_assets.encode(clip, sample, 32, 0), 240, 67)
+
     def test_impossible_limit_does_not_emit_a_degraded_gif(self):
         with (
             patch.object(gif_assets, "CUSTOM_GIF_MAX_BYTES", 1),

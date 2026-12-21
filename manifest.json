@@ -8,1919 +8,2031 @@
       "id": "001",
       "name": "Bug",
       "path": "stickers/001_Bug.gif",
-      "size": 4976816,
-      "sha256": "f0a463952e6a0d2eef8666d4f6e4796f76d53faf41a1799f46f8cae58ab1d29c"
+      "size": 4712497,
+      "sha256": "a77fa53a4bf913f10ab0752d0812fef69a2fcd5fcf32afdc8010407938213de2"
     },
     {
       "id": "002",
       "name": "PNGTuber加载",
       "path": "stickers/002_PNGTuber加载.gif",
-      "size": 2102904,
-      "sha256": "fe051f53eb5b367f7249a6e93ee3a0c8b6197c9470f44bf0f2e08b9e841623a1"
+      "size": 1916337,
+      "sha256": "17437ea5ffd2f6c458fe51ee8fd4a54bc28659e7e3179b774c851cdae2d3b572"
     },
     {
       "id": "003",
       "name": "PNGTuber说教",
       "path": "stickers/003_PNGTuber说教.gif",
-      "size": 1123633,
-      "sha256": "7ac67e50cc2591028b65bf326259113db3f4a5942eadb7ab2879036f7cbb271e"
+      "size": 1094406,
+      "sha256": "8ee1667df88bd9db90a492ec4fe2d9ed9aade184fe3fbfa8b51e0b04a1a6473d"
     },
     {
       "id": "004",
       "name": "PNGTuber说话2",
       "path": "stickers/004_PNGTuber说话2.gif",
-      "size": 1061355,
-      "sha256": "2a759b2f0df0ea1a3816b68284dbffb159f5d89d2e9fa49112a67df7331c6c99"
+      "size": 1037306,
+      "sha256": "7867f510fa26c4860677434d43744605f3ee9cfe581835656d75f00522f8addd"
     },
     {
       "id": "005",
       "name": "PNGTuber说话",
       "path": "stickers/005_PNGTuber说话.gif",
-      "size": 1123824,
-      "sha256": "6825d8367af564243a30084dc36fa97fd07d4caa8acb7060f1899b3a4c2c61f0"
+      "size": 1113559,
+      "sha256": "292311eaaed2f2ff4e815a61e272c5c9606be68e86dd08149c5e4909fb71daaa"
     },
     {
       "id": "006",
       "name": "PNGTuber闲置2",
       "path": "stickers/006_PNGTuber闲置2.gif",
-      "size": 1965521,
-      "sha256": "bfbb68ca1e3ac745e66e93a3740cc2fa80d0b0941f6cfb7344958345e1161e25"
+      "size": 1932729,
+      "sha256": "18fde90d242ea26791556c4bcbd89f295ce7119ad62213a4b48bd9f06ed34dac"
     },
     {
       "id": "007",
       "name": "PNGTuber闲置",
       "path": "stickers/007_PNGTuber闲置.gif",
-      "size": 2098344,
-      "sha256": "03848c2a6370ab96e2f0748a14de74a06176b7e806d46b356e2586b9bc2f84af"
+      "size": 2070348,
+      "sha256": "f330bff455c04b62cbc5191fdc87e59c49fab32755ffe3f1943ffe33a448bf5b"
     },
     {
       "id": "008",
       "name": "Popcat帧",
       "path": "stickers/008_Popcat帧.gif",
-      "size": 805788,
-      "sha256": "625a63675090cda8643e6d78a978f21714f4fb72901cea4295e5d55e1844a837"
+      "size": 649710,
+      "sha256": "fea07a23866e5a8f0bb638ea1b0f0420eede1e558069ea4e5ae2d5e2f16bd230"
     },
     {
       "id": "009",
       "name": "Popcat平滑",
       "path": "stickers/009_Popcat平滑.gif",
-      "size": 764901,
-      "sha256": "92dc64b6d950b6d975e0b0d3c5d87f44f242447cb629ebf7b1318fed55947a45"
+      "size": 757422,
+      "sha256": "2eb52e3b9bdfaef3b727649e90ff675855bab142419c7ba906415a51bb164d18"
     },
     {
       "id": "010",
       "name": "Raid1",
       "path": "stickers/010_Raid1.gif",
-      "size": 2803039,
-      "sha256": "ee54da565030b2aa282b3bac92144bd9881e690b4a534aeadda9f07707d4dff4"
+      "size": 1688839,
+      "sha256": "416cbfeac5c460193666bf314518f0378e8be419e34a7c59e338b32edd996bf7"
     },
     {
       "id": "011",
       "name": "Raid2",
       "path": "stickers/011_Raid2.gif",
-      "size": 3803398,
-      "sha256": "da1c0715a9370b25b4f290af0a2f5173acfa84ffd78cfddf1d90ad3886a5268f"
+      "size": 2288596,
+      "sha256": "6f77b94a56e4de4687bdec1956f03df8dd863b5b7084bddaf8bc368fc4982c11"
     },
     {
       "id": "012",
       "name": "TrashTuber说教",
       "path": "stickers/012_TrashTuber说教.gif",
-      "size": 1097931,
-      "sha256": "37b33c06c5a619c26a1c778f1d885524115db57419781e0925ad51ce10b04a1d"
+      "size": 1012799,
+      "sha256": "41b1652a3bbce98f1897d50d2b1ea4256e4c36f88de0d4ad2877a98b069534ea"
     },
     {
       "id": "013",
       "name": "TrashTuber说话",
       "path": "stickers/013_TrashTuber说话.gif",
-      "size": 1091671,
-      "sha256": "31d184eb49ee325f5c137eb14df40fa9e9ca4dfd8e5ac4d5da7a48aeb27e9952"
+      "size": 1020773,
+      "sha256": "d96b3d47ddf0e7332db162f47772f51d86e0e6440b40f71719f28b075d6f2b1b"
     },
     {
       "id": "014",
       "name": "TrashTuber闲置",
       "path": "stickers/014_TrashTuber闲置.gif",
-      "size": 2206546,
-      "sha256": "50100fe37e8ab1a2de5fa58d071d84ae58a28b67c97bbf465f045a3a9163e86b"
+      "size": 1877956,
+      "sha256": "aed59034147a53fc70adbbfb9936e6c12a971c3b3e58c1c072c13a501a1936b8"
     },
     {
       "id": "015",
       "name": "主意",
       "path": "stickers/015_主意.gif",
-      "size": 2888854,
-      "sha256": "3c02e4a1e3278c39eaa3c41d5869d86efff6d045649f28caad0d894c67a3a83a"
+      "size": 2891431,
+      "sha256": "60cf51c0b6444da7e8f31268c49949bc7f9d47b34a69af74d02566c4de794be5"
     },
     {
       "id": "016",
       "name": "停止工作",
       "path": "stickers/016_停止工作.gif",
-      "size": 4112028,
-      "sha256": "26ee5d7dc7b413972b8a116cdc21debd883f2c3ef41abab0f3fa825de9a0ff92"
+      "size": 4211537,
+      "sha256": "424fa6ab3f857d3521be811893baf23b22d4ceac149e8928a20e951d99c2c5aa"
     },
     {
       "id": "017",
       "name": "催眠",
       "path": "stickers/017_催眠.gif",
-      "size": 4603001,
-      "sha256": "1f61e370140a6f768bd8a7a76e6d9d36f246cb3d680e36b5cff913e0feb34d28"
+      "size": 4557855,
+      "sha256": "5bc614f97c2150bcc1cea9bd0667054d4ec28044848ec59bad9a6c70d8844d53"
     },
     {
       "id": "018",
       "name": "像素墨镜反光",
       "path": "stickers/018_像素墨镜反光.gif",
-      "size": 3451382,
-      "sha256": "d3b8f3823e530cb62f49d10ac6ae40607803d4e623cdc0fee99e8a19ecf83597"
+      "size": 3428435,
+      "sha256": "b909b4530345910413b97a44d1ca6025c96bfc0045bfa7b0c86a8be195b3905a"
     },
     {
       "id": "019",
       "name": "冒泡1",
       "path": "stickers/019_冒泡1.gif",
-      "size": 1717376,
-      "sha256": "9acaf285bdd129f3b5e6cc3c1e07949f1709fc313551b1c5469609150643dd26"
+      "size": 1803039,
+      "sha256": "bf53815eb3931040a365d1bb0d2477023157216d3d0f99d4be40b278e645e346"
     },
     {
       "id": "020",
       "name": "冒泡2",
       "path": "stickers/020_冒泡2.gif",
-      "size": 3486672,
-      "sha256": "5d203ecc3dc6f31f242aabd58f3f9321f5388a5f1c440908fab0cf642ca7db6f"
+      "size": 3417429,
+      "sha256": "06e8cfe027810666524f99f6aad18311a00fb829c1a51fffe6a8f88c6a844ab7"
     },
     {
       "id": "021",
       "name": "刀1",
       "path": "stickers/021_刀1.gif",
-      "size": 2553706,
-      "sha256": "c588b7d49f287bae598833f813ad63f65ccfa63bba28a38cc5bd2cca92b4138b"
+      "size": 2534712,
+      "sha256": "da5a7c8b89e4329faee6dd30117d5314ce00970f3426f9b9bdebc2d9ebb3e673"
     },
     {
       "id": "022",
       "name": "刀2",
       "path": "stickers/022_刀2.gif",
-      "size": 3164557,
-      "sha256": "aa103a919ebb23d2b2348253da1d0ba91d71d45e194f11c0df9f9a9fd5627cbb"
+      "size": 2878620,
+      "sha256": "2fbe5f9e56ba5f67cc597e6e49338f0f10000f556806076cf4d9233e239fe8a2"
     },
     {
       "id": "023",
       "name": "到达(拿勺子)",
       "path": "stickers/023_到达(拿勺子).gif",
-      "size": 4300092,
-      "sha256": "42032706b4ead901760e463bc174e037d3d79c6388ef38a718db2216ddb5e778"
+      "size": 4226574,
+      "sha256": "d29dc2f0d17fb67d3ad136aea870429d81a3b2e3c18c901749a392ae59ca3e48"
     },
     {
       "id": "024",
       "name": "到达(拿筷子)",
       "path": "stickers/024_到达(拿筷子).gif",
-      "size": 4395179,
-      "sha256": "2fb2f40c5500fa9b41b075b71654804c463ccb28159d12c09d53636fcd57ea4e"
+      "size": 4247424,
+      "sha256": "eeaf34ede111aeea1b0090c5b86bf1f48c1939c48917663e91902f805a2fef0d"
     },
     {
       "id": "025",
       "name": "到达",
       "path": "stickers/025_到达.gif",
-      "size": 3941000,
-      "sha256": "9c589e4a5247f7d6a3bdaf11318bee5acaa4fd2077cf58225919b5de950cf9f0"
+      "size": 3696302,
+      "sha256": "f638380677c55747d0ff15635c4d037d25d626f521ff6976436062e118de6d62"
     },
     {
       "id": "026",
       "name": "加油",
       "path": "stickers/026_加油.gif",
-      "size": 2113745,
-      "sha256": "5812d52d982fcf2aa90ae1a458de84f37c09c6497fbf99a52fd3e92b96ae816a"
+      "size": 2020370,
+      "sha256": "a6395940f05990a6d50abbebc0776506ccd7fdcf8385bf4ac0952e0e4bdec32d"
     },
     {
       "id": "027",
       "name": "反向点赞",
       "path": "stickers/027_反向点赞.gif",
-      "size": 2057343,
-      "sha256": "1fc477d77f1d3ac7cb5c8d8ea50d565543af659c9d4952caa05174a1cbfa6059"
+      "size": 2118157,
+      "sha256": "9ac4a2243f30293c08723346064c8824038988a00d0e0ed67f8f5de6e090d6dd"
     },
     {
       "id": "028",
       "name": "叹号",
       "path": "stickers/028_叹号.gif",
-      "size": 2700716,
-      "sha256": "5ba51700680bf502aee7da7c68cf761e1de59748f60dc2cb18830603104e50a4"
+      "size": 2550764,
+      "sha256": "529f468039b4a24b8da060cf6201869c3c9954979986015e480d89847c0fa289"
     },
     {
       "id": "029",
       "name": "呆1",
       "path": "stickers/029_呆1.gif",
-      "size": 2077922,
-      "sha256": "1d92d640545728fe575c198d17993d5b4a0035ff36dc0a4a99519752839d20ff"
+      "size": 1898623,
+      "sha256": "3851272cd1b2f8e7386c762a8fdbb289f85fe4b12e6704dc453adb570b27e793"
     },
     {
       "id": "030",
       "name": "呆2",
       "path": "stickers/030_呆2.gif",
-      "size": 3507466,
-      "sha256": "373ab35523d9d71513447704af6f317d9acfb1d1866502fd14d136f5819afc94"
+      "size": 3316438,
+      "sha256": "d881f2191c7852ad31915a5615323e0332c0f7f839bc4218d31f62049e998a5b"
     },
     {
       "id": "031",
       "name": "呆3",
       "path": "stickers/031_呆3.gif",
-      "size": 4084505,
-      "sha256": "75b5416cbabc760b4911d0b051f348292e874410d7b8d8ce2db3e7b445493ba2"
+      "size": 4189335,
+      "sha256": "f7754ec8d9bb338c37d5fd5b01e1afb639f1df463e6c68a2f4d946593322f206"
     },
     {
       "id": "032",
       "name": "呆(贴纸)1",
       "path": "stickers/032_呆(贴纸)1.gif",
-      "size": 1956952,
-      "sha256": "0b415ba7f732df046bfe761dfc00b5698038fe4a3258f7e99ac3a603fedd43cf"
+      "size": 1918873,
+      "sha256": "e1e594d905f38a9cdaaf319c89be9aff90eb85332ce4ec2d801f059b50454083"
     },
     {
       "id": "033",
       "name": "呆(贴纸)2",
       "path": "stickers/033_呆(贴纸)2.gif",
-      "size": 3432087,
-      "sha256": "455b09cf499dccd4f51c22508fdc40dcb66d98944e7b1cf6f136633009fb0a61"
+      "size": 3301719,
+      "sha256": "3ad17e6e6835acecea50fab46cc7b6e616a04db6c5eb389f6b49e0d3d661a985"
     },
     {
       "id": "034",
       "name": "呆(贴纸)3",
       "path": "stickers/034_呆(贴纸)3.gif",
-      "size": 4237506,
-      "sha256": "2f678f184c70e0fcbf1d6dd4c02422b8e5f105bf9d23f826ddbbd98d4ef309df"
+      "size": 4223502,
+      "sha256": "09e3c75a9a86caa12a79d4f93b5f12dcc1075c075381069ad908a20c60ebeb18"
     },
     {
       "id": "035",
       "name": "哭1",
       "path": "stickers/035_哭1.gif",
-      "size": 4145887,
-      "sha256": "7a058bf79bb22ecdf5ba3d64bf4d42157e9855a2e84b7cab09458c10f255fc5a"
+      "size": 4206892,
+      "sha256": "49cfb53137c53f292041f8e5914e97be35b63c2c748abc4e3640ffb72932d39c"
     },
     {
       "id": "036",
       "name": "哭2",
       "path": "stickers/036_哭2.gif",
-      "size": 4301007,
-      "sha256": "fd098b737c70c00021356b0c404ff377c29bcb9443413d4025b971d2417fd760"
+      "size": 4010317,
+      "sha256": "9d707a5739b35398a47a302ec6dda01ae1c1a5c90131e31138ea9c8b3dec72d1"
     },
     {
       "id": "037",
       "name": "哭3",
       "path": "stickers/037_哭3.gif",
-      "size": 1106031,
-      "sha256": "bc7c1e8881e8f574be5e316cd1a0c74f3df1825beed79fc39e99e5b1c48a4736"
+      "size": 1066708,
+      "sha256": "840d038406f05a845f35b27f2763b13fdd044635166ee4c93e7aa5cf28c43a0b"
     },
     {
       "id": "038",
       "name": "唱歌",
       "path": "stickers/038_唱歌.gif",
-      "size": 2608681,
-      "sha256": "c2f780869592c2a569800983190c2afab6eb368586d0b0aed51d932d9f92c347"
+      "size": 2443279,
+      "sha256": "e4f18ff541e2ddc647ffbf10481e256a264d9ab23fde1e4cf18833437be82b7a"
     },
     {
       "id": "039",
       "name": "喝(饮料杯)",
       "path": "stickers/039_喝(饮料杯).gif",
-      "size": 1453013,
-      "sha256": "a0cc5a519de3cb84de68375ac4d1a871a624d6aec87213b32c8ff7a255d0c042"
+      "size": 1407281,
+      "sha256": "b5ade780f96e4a04d7f7d277065296292f0f8e16cad6054277be69b8248d65a4"
     },
     {
       "id": "040",
       "name": "喷剂",
       "path": "stickers/040_喷剂.gif",
-      "size": 3119241,
-      "sha256": "ee9f222ff318642309d369e5e4bfca55eaa6c0693c107bb4301c7f485d43db7f"
+      "size": 2919575,
+      "sha256": "4c61416d5f016b9bb2b267d6de938a91cc3b2e790bfe242300933000aacb0650"
     },
     {
       "id": "041",
       "name": "坐牢1",
       "path": "stickers/041_坐牢1.gif",
-      "size": 2650957,
-      "sha256": "8de0414e1b484d5a7f5bab8ccb1cebb7d9bc32c30669391e46c59da6fb64352d"
+      "size": 2525679,
+      "sha256": "8baa00aaba105cc0a04d559e24faf6128a6c99b83edfff39686e8eee03a3754f"
     },
     {
       "id": "042",
       "name": "坐牢2",
       "path": "stickers/042_坐牢2.gif",
-      "size": 398345,
-      "sha256": "907ba6fbb71c383d192060cef18ee95075960921d90c19f8e15801155a2f2666"
+      "size": 359015,
+      "sha256": "38debb13d91efa894eb7e0af40b1a3a58e791999828e09fe0465a70cd6049d04"
     },
     {
       "id": "043",
       "name": "垃圾桶",
       "path": "stickers/043_垃圾桶.gif",
-      "size": 407119,
-      "sha256": "6f69c005c0a4502844612e844e77a55a1fe9096f166b9dc68d3c2f6230bc5881"
+      "size": 368747,
+      "sha256": "5012fd080b0ce8862d34b364a2ab8c2cd4e7465b26fe20b5981073be77ed67fc"
     },
     {
       "id": "044",
       "name": "墨镜反光",
       "path": "stickers/044_墨镜反光.gif",
-      "size": 3387173,
-      "sha256": "6737756aee7a5c9e33d6a6393de80b76f131e82c615c8155b8cfd096409594fc"
+      "size": 3372232,
+      "sha256": "241f7c4977c13aef731b947cd8b56960de74a22a7f97a1721cfb9dcd2dbaaee1"
     },
     {
       "id": "045",
       "name": "墨镜拿下来",
       "path": "stickers/045_墨镜拿下来.gif",
-      "size": 4266174,
-      "sha256": "ee49ed9ddd89596c6f5c8de918a0a472fb5f4c6d5ebd84fc74610f17ed5c1763"
+      "size": 3834347,
+      "sha256": "af4055af0fe4359c37944c5e2807e9f9c4ac3c5157036c458cc8109c8d42f3c2"
     },
     {
       "id": "046",
       "name": "复活节",
       "path": "stickers/046_复活节.gif",
-      "size": 3280102,
-      "sha256": "e28c56182b5854841c7cd933b6af24cc42b6c76522844653903f0289127f5ed9"
+      "size": 3217108,
+      "sha256": "1c31c8c6c63801c13487685d1171d4961ea5a5ace1e0a205f36d55728864a191"
     },
     {
       "id": "047",
       "name": "头晕",
       "path": "stickers/047_头晕.gif",
-      "size": 2735290,
-      "sha256": "bd1032924a6a8d80280713730bf0256376cd51c206a0915aa546719a942f73aa"
+      "size": 2920841,
+      "sha256": "166472f04576eb987f2e5f16db053cdb48c5efb0912e0fea9944c7bcc1e11a9d"
     },
     {
       "id": "048",
       "name": "害羞1",
       "path": "stickers/048_害羞1.gif",
-      "size": 2206451,
-      "sha256": "6a08e09e6e68f04fded72aaacc994084093f0079ff555139210e9a4ab3ca691d"
+      "size": 2015543,
+      "sha256": "eba0f75863d02c9dd6f4c8440e5e051c4c1899351137dd495022a57de55a85ef"
     },
     {
       "id": "049",
       "name": "害羞2",
       "path": "stickers/049_害羞2.gif",
-      "size": 2044856,
-      "sha256": "70e76811e71ce4f19b502be02dea731ff2710d44df1b2d154b10f5182c8f7143"
+      "size": 2145746,
+      "sha256": "7f69ee2ae7f344eede85e893f070fc2e53bbae4f9f801bf7a19a1a3da5211dc3"
     },
     {
       "id": "050",
       "name": "工作(小睡)",
       "path": "stickers/050_工作(小睡).gif",
-      "size": 3786837,
-      "sha256": "f56a6f8960356fbe25582116a888b341d77a7cc1d2d8fc2ca78580861a3f5e71"
+      "size": 3777992,
+      "sha256": "1a9dee8d4ec64537611cad6c7a23e37174ba0d8493f5d57969654dcf7a7b2f5c"
     },
     {
       "id": "051",
       "name": "工作(普通)",
       "path": "stickers/051_工作(普通).gif",
-      "size": 1236714,
-      "sha256": "235292163177ff9720f89afd56691fa569860e82e4c0107280cee66298174661"
+      "size": 1140999,
+      "sha256": "8bc3db2207640e1e10fc81797b159f1c9fb1cfc13fe7db94854543b3c8528da0"
     },
     {
       "id": "052",
       "name": "工作(生气)",
       "path": "stickers/052_工作(生气).gif",
-      "size": 4010790,
-      "sha256": "ad504e9c2f3d0a285d81dcbfab687b11b06f7c6d92a83cfb7cd622ccc3a51f0c"
+      "size": 3782777,
+      "sha256": "354ed80c67580bc738cc7d4dfe1f6b6b786c8915f97708dcb3c80fa79fd40b04"
     },
     {
       "id": "053",
       "name": "工作(疲倦)",
       "path": "stickers/053_工作(疲倦).gif",
-      "size": 3996572,
-      "sha256": "ab872560ab49d549b92d5e097b71910a3990d247251de3d45f68f2dd12b41e79"
+      "size": 3816987,
+      "sha256": "788ca8433c733c32ec5b8bd43ddeef48df40d5cafc9254fca2fd0759e3b7d6b3"
     },
     {
       "id": "054",
       "name": "带薪拉屎(困难模式)",
       "path": "stickers/054_带薪拉屎(困难模式).gif",
-      "size": 4864273,
-      "sha256": "fd43655b4c9791300fa1c92e58955cade257f07e805119c5075bd3292e7eea5a"
+      "size": 4764817,
+      "sha256": "aad9fe1f58fe386694f85627596ed22030c992e2014a46615f0d854330cf227e"
     },
     {
       "id": "055",
       "name": "带薪拉屎(简单模式)",
       "path": "stickers/055_带薪拉屎(简单模式).gif",
-      "size": 2999819,
-      "sha256": "527e04a10324c70a30b3e6aef703f872d3711819c54521edc25a3384a7a1e1cd"
+      "size": 2733452,
+      "sha256": "820f4e66a4a5c49165bf3159d50d07ca4db37aaa1704eda18d4a87d2653ed112"
     },
     {
       "id": "056",
       "name": "庆祝",
       "path": "stickers/056_庆祝.gif",
-      "size": 2790657,
-      "sha256": "291174702ff3dfc16a3e492927dd208df615405373d70c189f222c3ce48c553c"
+      "size": 2687300,
+      "sha256": "9a017fc3cb7831b47dc456b14513bc887413e90e4df65a02e0ff5959b1a617c4"
     },
     {
       "id": "057",
       "name": "得分(0分)",
       "path": "stickers/057_得分(0分).gif",
-      "size": 4019291,
-      "sha256": "749d13e2cd91e6c7dc528ae1582ce987ac1e670e72e7fda7bda0c78da2988bb8"
+      "size": 4207486,
+      "sha256": "bf85252d4e5669e9b9fb8cd37e6725eb9d543ae8893f7556a4dcbee915e4b25f"
     },
     {
       "id": "058",
       "name": "得分(10分)",
       "path": "stickers/058_得分(10分).gif",
-      "size": 4026157,
-      "sha256": "fe91d5081535cb91c1c339e9b74162910e2937f6bb6d9018dfe13857cfb30d0f"
+      "size": 4239587,
+      "sha256": "1fb09b791c0760503c24ec0f3e5e87bde3351bd0f6e0931102af59c79fb9c027"
     },
     {
       "id": "059",
       "name": "情书",
       "path": "stickers/059_情书.gif",
-      "size": 3232392,
-      "sha256": "5904ff1b904a1d7ef8b52126b833968fcd084f58febaf59052d5183a5495226e"
+      "size": 3076797,
+      "sha256": "5755e5b51d660e810687780741038e9734e3ecdf38461725f7fc0a2d1927c7a3"
     },
     {
       "id": "060",
       "name": "惊吓",
       "path": "stickers/060_惊吓.gif",
-      "size": 2424143,
-      "sha256": "5c0f24a0409953b12308a260f3f29c4816c77c26195a1468878cba490b6214d4"
+      "size": 2459686,
+      "sha256": "2cfc6b8aa78594adfbd49ecbae8f0423e869e5e73c0888ef2201eb6a481ca3b7"
     },
     {
       "id": "061",
       "name": "打字(恼怒)",
       "path": "stickers/061_打字(恼怒).gif",
-      "size": 684911,
-      "sha256": "31d1f069b74dc1384b7195ecb9881dceb638f1af3c9feb55c11ee120f751859c"
+      "size": 625777,
+      "sha256": "87902859f6656597c2d8ec83046032ce1baaaa32c0575e5431a1225480a81b99"
     },
     {
       "id": "062",
       "name": "打字(普通)",
       "path": "stickers/062_打字(普通).gif",
-      "size": 1949309,
-      "sha256": "fde4cbdd19458f16bb92eaf864de06ed4378608e3c6942191720fc6d808f119b"
+      "size": 1869160,
+      "sha256": "2907e72181197f0e5dd9aaba39280497c7801b2c289a3b629fa27ad4a17d8b5d"
     },
     {
       "id": "063",
       "name": "打字(生气)",
       "path": "stickers/063_打字(生气).gif",
-      "size": 623354,
-      "sha256": "6db18d36b23936d737dec28f175213ad61d77fd1604b905aa4b0f541cfdfa203"
+      "size": 587064,
+      "sha256": "e56647b22f8a798b0a4dc1b944ed98013b8065545696aaba8f13c491afcfcbff"
     },
     {
       "id": "064",
       "name": "扩音器",
       "path": "stickers/064_扩音器.gif",
-      "size": 1058232,
-      "sha256": "b063fab73eb4563978dde06c82e4930de3d2158e962df30f872816912afeb3e2"
+      "size": 1017014,
+      "sha256": "5b50effc4f44269d929febe8b6b03726e4fa5b7bb9f65904958ce31e8882c444"
     },
     {
       "id": "065",
       "name": "抓拍(手机)",
       "path": "stickers/065_抓拍(手机).gif",
-      "size": 3771724,
-      "sha256": "fdb3fc3086c670d9b4b50fb592db5c13a607022cfe51892c533e797e7b43e67c"
+      "size": 3588401,
+      "sha256": "c9b854bd5fce36f602ed448545f0dcb849f46e375444f13a1d5be25ead12e077"
     },
     {
       "id": "066",
       "name": "抓拍(摄像机)",
       "path": "stickers/066_抓拍(摄像机).gif",
-      "size": 3617488,
-      "sha256": "9773e1eb1569b261eb8804c88b2144e086ba7af483f17f84d1064459cc4ce239"
+      "size": 3640572,
+      "sha256": "767b1c484bff062be8fd604832413e6053b2381c521e8397a30dfc032e5d9cea"
     },
     {
       "id": "067",
       "name": "拍蝇",
       "path": "stickers/067_拍蝇.gif",
-      "size": 1256636,
-      "sha256": "9220f186332e6828f2856ad6efa796d6f34c147c71360ec8c99497418f9fe17d"
+      "size": 1184850,
+      "sha256": "40d9255879727b862ef6f113867722ca0b805b50e0e916a5f5ba6316576cd0d0"
     },
     {
       "id": "068",
       "name": "指",
       "path": "stickers/068_指.gif",
-      "size": 1902685,
-      "sha256": "ede2ad26f9ca0452839e6bfd841928dc11a1e8b1b4d0a6f885e7a7e377e27ed5"
+      "size": 1716358,
+      "sha256": "fd69c85ec18496ac8ac8c639b6062424402f28fecef8352c8480306b87fb2fd6"
     },
     {
       "id": "069",
       "name": "摇头",
       "path": "stickers/069_摇头.gif",
-      "size": 1306544,
-      "sha256": "0828faaa3f9166d098086f81dd376fb59dc508d2d58573619caef09fb3cd8e94"
+      "size": 1246652,
+      "sha256": "04020e02785f1029bb2a1249fb391cf1f7e744e7f9176e59f9108cc68c56e6f7"
     },
     {
       "id": "070",
       "name": "摇铃",
       "path": "stickers/070_摇铃.gif",
-      "size": 1029665,
-      "sha256": "0eb74a59173e96c4c2e076f6517f525411aae5429118b5eb718fe0e5256a60f5"
+      "size": 964249,
+      "sha256": "b9283b7a1179e1552b93aec8580f4136230aa5a7b947a8896339b56dc6c16017"
     },
     {
       "id": "071",
       "name": "摸头",
       "path": "stickers/071_摸头.gif",
-      "size": 1326773,
-      "sha256": "66a16caeebbff77b8ad44536ad11e0e03fd55d4424742b848a1f07d6b982cc88"
+      "size": 1254838,
+      "sha256": "c6ec25fb8763dd5a0470175a3f91d5c84f6f22eb05499ee8cde51b8f2151f539"
     },
     {
       "id": "072",
       "name": "撬棍1",
       "path": "stickers/072_撬棍1.gif",
-      "size": 3214651,
-      "sha256": "5d5a01600531c3f2ee8e9e6a8bdee4dacefc45353fc6fab45c11c53fb9fea56b"
+      "size": 3243288,
+      "sha256": "986754e39e9a64c88d329ccc6e7e354a567dab86c03344da9cc339be33d4a158"
     },
     {
       "id": "073",
       "name": "撬棍2",
       "path": "stickers/073_撬棍2.gif",
-      "size": 3381946,
-      "sha256": "1b0ffee1eab83c3d0ff4cdbf94302e3390e480325e05b4e5994d963a52061659"
+      "size": 3313793,
+      "sha256": "7f4bd133fa849d71b3932df11346ec6378ea129ed8ad09b9385b5187ff530dd4"
     },
     {
       "id": "074",
       "name": "撬棍3",
       "path": "stickers/074_撬棍3.gif",
-      "size": 3550665,
-      "sha256": "3a57050da759806226f2aa08866e331e666a6ce569101a4a0109479dc36a3369"
+      "size": 3518385,
+      "sha256": "66c7b8b0ce7eb0d329e7ef5698cafd76929af41625c6da38da5178ec2350732c"
     },
     {
       "id": "075",
       "name": "敲头",
       "path": "stickers/075_敲头.gif",
-      "size": 1314739,
-      "sha256": "c4d5e485d0fda31dda6ee87e0f2747016de142f5949350b1f5c5c2f361075fef"
+      "size": 1114742,
+      "sha256": "328927cd74cfe736df792c3fe95b446b967d2688b8655a8a651576d9522ff0c4"
     },
     {
       "id": "076",
       "name": "期待",
       "path": "stickers/076_期待.gif",
-      "size": 5634651,
-      "sha256": "9bc003a5967c8cfbf5c91fbde659cd8643b3bbfc1e34d00bc31326b0211e33e7"
+      "size": 5810885,
+      "sha256": "be71ded98571de76d1309bbb0b1d9b685efd71dad9fcd2187a61b681bdd30bd8"
     },
     {
       "id": "077",
       "name": "枪",
       "path": "stickers/077_枪.gif",
-      "size": 1276669,
-      "sha256": "6fa2c18f97ada510f8a8d294e313981a91c35ce9ac66b8fe0a569fbefd182114"
+      "size": 1207439,
+      "sha256": "ad676d019597d73c0304e3cea4deea890742c4aadbccb800eabcf9f113237e37"
     },
     {
       "id": "078",
       "name": "死亡",
       "path": "stickers/078_死亡.gif",
-      "size": 2806576,
-      "sha256": "3013c7e0bce020d4492b0245181a579452e2914dbcf64684fa68e2e9158e1885"
+      "size": 2916539,
+      "sha256": "5b95686638a01fb6e3cff2d4e97281d328e86a6ba5f84500f65bdf9ac62171ee"
     },
     {
       "id": "079",
       "name": "汗",
       "path": "stickers/079_汗.gif",
-      "size": 2756103,
-      "sha256": "aa634f67fb083bee224cc9400f58b6b68651a99ba5e959c7d36aada1462d235a"
+      "size": 2808886,
+      "sha256": "ae65fbde685b0f8dda0d10d9159f147be6ae92d48de53b943392460307df0fc8"
     },
     {
       "id": "080",
       "name": "点头",
       "path": "stickers/080_点头.gif",
-      "size": 1776412,
-      "sha256": "d60ed9e9440bdfac01f99e155ba5b9820563de53b48e27cf416ab9105d57c414"
+      "size": 1576227,
+      "sha256": "ac277a8141fcd46f2d9e05d6657cd3dae64a6fe25ecaebc94089e2840c4f7405"
     },
     {
       "id": "081",
       "name": "点赞",
       "path": "stickers/081_点赞.gif",
-      "size": 2165378,
-      "sha256": "4cce55d6382fa6a891bfd9a525a3c83a7fde9bce88923b6d5a99b9d6d3a747aa"
+      "size": 2107623,
+      "sha256": "012de11b7942cf39e86604e893e380c616282d1d4655997618e2750a8051292f"
     },
     {
       "id": "082",
       "name": "爱心1",
       "path": "stickers/082_爱心1.gif",
-      "size": 4843812,
-      "sha256": "15ca43b67e0fa8123777a453c474555abbb291a6002cc866c1892b9f2fe05d55"
+      "size": 4577381,
+      "sha256": "5b8fa75d311679f9a607ac484727d2ed4f958d1c8cd609b094c41d2c14f0d59a"
     },
     {
       "id": "083",
       "name": "爱心2",
       "path": "stickers/083_爱心2.gif",
-      "size": 4502473,
-      "sha256": "294ad4486b642c6294a31b83651afcdc1364f8525258a5d74a225dbed7c207fc"
+      "size": 4350521,
+      "sha256": "23136ce9163169a13e67674cb6f40767baff49bf66ba86925278e0478d6a30e6"
     },
     {
       "id": "084",
       "name": "爱心3",
       "path": "stickers/084_爱心3.gif",
-      "size": 4501884,
-      "sha256": "51866e42bb393a68d1a7ccac9b0b70fe0f550c1e9831ae7b29cc14f4d61d1b9d"
+      "size": 4242558,
+      "sha256": "62b2eeb32654bc36afb0b9328625f14af31fc2e24a0c78d96ac0f4f79cd64592"
     },
     {
       "id": "085",
       "name": "玫瑰",
       "path": "stickers/085_玫瑰.gif",
-      "size": 3052593,
-      "sha256": "4a6533ec982a395d86308937e2696ddf05ffd17daf624799c946d9249bd4d2f4"
+      "size": 2635614,
+      "sha256": "51f8789db6da06bc03998caa4651836db867ebe0f84e54bc2c38c0d46f4fd1c3"
     },
     {
       "id": "086",
       "name": "生气",
       "path": "stickers/086_生气.gif",
-      "size": 4426557,
-      "sha256": "5c8d27d86719a9e222a4a65a33955209de7185611bffd579de61e7aea550121d"
+      "size": 4219561,
+      "sha256": "2ffc6c25d268aca1fd29503493e0c8f48166b852cf48673cbc1ed3a2db2795f1"
     },
     {
       "id": "087",
       "name": "画板",
       "path": "stickers/087_画板.gif",
-      "size": 1681278,
-      "sha256": "ed52c81eb44856cc9e077d5029284e87b6c356ee968a10970223eeb682dde1c8"
+      "size": 1727550,
+      "sha256": "cdd61472cd2380e20fd2770d3b0f901574603a231eb32734c818640e2d21d729"
     },
     {
       "id": "088",
       "name": "睡觉(UU)",
       "path": "stickers/088_睡觉(UU).gif",
-      "size": 4621579,
-      "sha256": "5aba87a0c7cbe2da4dfaf757e7c1515f431aa5c2cc3c446005ba9c9c14e877b2"
+      "size": 4894440,
+      "sha256": "8d053565a869dbd003f86970ba74dfa2a0f3c97e297b683c0ea70ad38231c0a9"
     },
     {
       "id": "089",
       "name": "睡觉(准备阶段1)",
       "path": "stickers/089_睡觉(准备阶段1).gif",
-      "size": 3644868,
-      "sha256": "7c12083bbf96f65630dec9f0de11312f431fe29c26f40a4fee40ff94f248f8dc"
+      "size": 3350342,
+      "sha256": "5dd62b13a8f9c1bece95755b4f68ac369818ea7ead9dd198a7a0dffd84a546cd"
     },
     {
       "id": "090",
       "name": "睡觉(准备阶段2)",
       "path": "stickers/090_睡觉(准备阶段2).gif",
-      "size": 3449976,
-      "sha256": "661988ecbc9ce59fc5cdf727ea49996f908c2a2ddc1c4ac86f649b624c938bc0"
+      "size": 3316908,
+      "sha256": "68ac92c3bc40ca660e39240277de64e884364f2f14aa06677082b825495a3ed9"
     },
     {
       "id": "091",
       "name": "睡觉(普通)",
       "path": "stickers/091_睡觉(普通).gif",
-      "size": 4806320,
-      "sha256": "ff859cea6f4b8993a76cfd780e3e0889c6b4fcac4b3dbc1b5d180bf4d6cd9bbd"
+      "size": 4770893,
+      "sha256": "cc0f7321cfa0291ebddcb33a18172f311e047153cfc86526ce86cf972ed2b44a"
     },
     {
       "id": "092",
       "name": "笑(指)",
       "path": "stickers/092_笑(指).gif",
-      "size": 2055689,
-      "sha256": "c3f0b9627ad18b1ea4f375956c434adf0b54646cd2240d6a629a7e76b488c690"
+      "size": 1924040,
+      "sha256": "e2f2ff8b49e0ce4028b8a5ec13d668d6afb08261014755392544fc7c7f308877"
     },
     {
       "id": "093",
       "name": "笑",
       "path": "stickers/093_笑.gif",
-      "size": 1951106,
-      "sha256": "b09567e81e7e18fde017dff486bba536ee197949266b246950929ff24c15f652"
+      "size": 1801751,
+      "sha256": "085a654e41c0f4243dbe8bf4e57917382c962ebbd1c733543d6f82d31a7f7b12"
     },
     {
       "id": "094",
       "name": "紧张1",
       "path": "stickers/094_紧张1.gif",
-      "size": 2451300,
-      "sha256": "2d7f0388a4c8a986e4c8ff6863c202a0ee0bfdf769421d22ef7e583b69f5d35e"
+      "size": 2389337,
+      "sha256": "4cb39d0a9355beb06b174bdc55de894d2123c66a58dfc5559b13586c1dbacaff"
     },
     {
       "id": "095",
       "name": "紧张2",
       "path": "stickers/095_紧张2.gif",
-      "size": 2685305,
-      "sha256": "57cff90ab77ad7da8f727166bbcd1529a3d7a43fac6f57a53d69571b5ba30d3e"
+      "size": 2530956,
+      "sha256": "56b9162d1b64703ae830a3ad24160627af61bf65d0aaa2a23cc59e77bb05b073"
     },
     {
       "id": "096",
       "name": "红包1",
       "path": "stickers/096_红包1.gif",
-      "size": 2206683,
-      "sha256": "d1b71f7a1c229a76d03d486b51370e3c6ee6b596b840caa72c2d1ca8cc307928"
+      "size": 2138534,
+      "sha256": "e8f9aecbd859e38dd8fa69e02ca739760af0428987822f063a954becdfe463cb"
     },
     {
       "id": "097",
       "name": "红包2",
       "path": "stickers/097_红包2.gif",
-      "size": 3986936,
-      "sha256": "482099b1c253b5b5c982f60b2f8b305d42a4ddbce74f2f821cd8f10e32bc5374"
+      "size": 3774543,
+      "sha256": "e7a04f81967cea9cfafe01a2b8cec20b42a9f58bc9f521a3e736bc1912b95387"
     },
     {
       "id": "098",
       "name": "胶带",
       "path": "stickers/098_胶带.gif",
-      "size": 3142670,
-      "sha256": "939ca93472e3ceaf4b286950fc843e5fea5c142584aa0f7937de0925dc47b00b"
+      "size": 3014888,
+      "sha256": "2347aecb385e83f3de9f0d9b56f40145b35cd8243f15959c6cfc38736a0261c9"
     },
     {
       "id": "099",
       "name": "自我安慰",
       "path": "stickers/099_自我安慰.gif",
-      "size": 4019958,
-      "sha256": "44033f1362737273cb06f4e380a895f7289b1ded77adc7f95965e6635762d57f"
+      "size": 3977976,
+      "sha256": "433ec8820dd2408a8d52930c7d5b5b0d3b6ec85f41933946fae97d0e7bcba364"
     },
     {
       "id": "100",
       "name": "舔舔",
       "path": "stickers/100_舔舔.gif",
-      "size": 2280526,
-      "sha256": "ecf1c0c50a655bf923bfeb6b3315afb7bd3ec7be86cc80ad4620208635943903"
+      "size": 2198533,
+      "sha256": "19dc4c62782d8997a3a4b7396a3d11360457682d772b7dcd7798b2331e2a3b09"
     },
     {
       "id": "101",
       "name": "荧光棒1",
       "path": "stickers/101_荧光棒1.gif",
-      "size": 2141002,
-      "sha256": "313d42eb646a05b66e3ada6354da3519cc173bfc9c4d37659aa8e1e725315c07"
+      "size": 2079766,
+      "sha256": "1b091d9c48c1ca4bcaf3f1b0c4885e9b3fa381b723145606f9330600db5d5767"
     },
     {
       "id": "102",
       "name": "荧光棒2",
       "path": "stickers/102_荧光棒2.gif",
-      "size": 2101793,
-      "sha256": "b54a79a61c64913b4b3ad62fccc2f33fa325645034ee6a13d1d7aad7f7f6e196"
+      "size": 1882716,
+      "sha256": "e79b34dd8e7c2fac08d427532a523c2020e91d873d7e8516403bea3ac50fa2c1"
     },
     {
       "id": "103",
       "name": "蛋糕",
       "path": "stickers/103_蛋糕.gif",
-      "size": 3334605,
-      "sha256": "5070f09efcbcf87734ccf9cb45a80f2d05d8cc799dd25fc9ab265a03255e1cad"
+      "size": 3233332,
+      "sha256": "11a0b88740ccc23133bb58f8c36bc36b234ecc6b0870ca697f7bcce41c057e32"
     },
     {
       "id": "104",
       "name": "要米",
       "path": "stickers/104_要米.gif",
-      "size": 4401984,
-      "sha256": "6864c54b652b38a12e266ff0d00fc1c983ed13e09435dc654953de05c7bac896"
+      "size": 3867277,
+      "sha256": "0d397680e5f69d404936cb55566d4cb4f719a13b3dd1438067e7fe013daff8bb"
     },
     {
       "id": "105",
       "name": "记录1",
       "path": "stickers/105_记录1.gif",
-      "size": 6247754,
-      "sha256": "44bf399579ef5e137ef4cda9078efc2a2c438c3ca031fb3d1e62571972c25463"
+      "size": 6027307,
+      "sha256": "be4467b6db3b79b75fc3dd9139b906676fb5b64c8e255981ccb3e76a5fb8fcb2"
     },
     {
       "id": "106",
       "name": "记录2",
       "path": "stickers/106_记录2.gif",
-      "size": 2287307,
-      "sha256": "d890bf96c8c649197af56bf886601659ae7d17ab1cd60a1d581fbf2dd15a4436"
+      "size": 2058124,
+      "sha256": "96940038f05468b1f3f15f8e24eac34aa72b32fedbc00e9442e7cd0dad3c4ae0"
     },
     {
       "id": "107",
       "name": "通知提示Bits",
       "path": "stickers/107_通知提示Bits.gif",
-      "size": 2076585,
-      "sha256": "82bfb344b5b97b59f134b97358bc95f1b93c40ed3f1c6563fbe6bec7ab615411"
+      "size": 1863398,
+      "sha256": "390fd0f38291f125654ae09dc332131a52138cac94c11a9b4a4a35a458355836"
     },
     {
       "id": "108",
       "name": "通知提示星星收藏",
       "path": "stickers/108_通知提示星星收藏.gif",
-      "size": 2070440,
-      "sha256": "a7e6c5029a3ad1feb0ea908e352ab2cb9436503b00296af48849f98e4f59bbbb"
+      "size": 1851755,
+      "sha256": "0fb43a56d0c5341ed66d66f5fe6b9684ea621a1c283906f0510f6a576d4fe331"
     },
     {
       "id": "109",
       "name": "通知提示点赞",
       "path": "stickers/109_通知提示点赞.gif",
-      "size": 2080089,
-      "sha256": "9bb348866b5363380d69620ff6b3121c930f7b82e43eccdef4295b7aa1c800cb"
+      "size": 1856719,
+      "sha256": "fcaa83b6ad021365c92b38a9993206b88cefae678d475bcbffd2be0651015acc"
     },
     {
       "id": "110",
       "name": "通知提示爱心喜欢",
       "path": "stickers/110_通知提示爱心喜欢.gif",
-      "size": 2071930,
-      "sha256": "03cd6387a6aaadc1f1e6c26fab895b14ba48b02a83723e5445dbdfb922e00290"
+      "size": 1861383,
+      "sha256": "0b1aaaacd5e42cda3d88e5deb03a55cc57c5f53b6889b36b417d85d6280e9de5"
     },
     {
       "id": "111",
       "name": "通知提示硬币",
       "path": "stickers/111_通知提示硬币.gif",
-      "size": 2123893,
-      "sha256": "252f7cbbc4cca900e486830c47bd6b9693e496460cad664a947fba486f8f00ba"
+      "size": 1905680,
+      "sha256": "b0762f92b8db9f5d1a8e49fe09f1b310926abfd8175d5e01689bf7df19d1020d"
     },
     {
       "id": "112",
       "name": "钱",
       "path": "stickers/112_钱.gif",
-      "size": 2209588,
-      "sha256": "f9f095877c75d85f9a323b1b802d1e1794018f54b9a9ed38f09838b7ac509abb"
+      "size": 1956328,
+      "sha256": "febde78e4d26f09dd806f1aa91685c857391fe9dd76b7d00bca717522a9d9b61"
     },
     {
       "id": "113",
       "name": "问号",
       "path": "stickers/113_问号.gif",
-      "size": 2718117,
-      "sha256": "6cf38ec4573326afe953261d1fd2e9b6c5a12fd64ab6c38328b0377c67fa9108"
+      "size": 2770662,
+      "sha256": "6a92cf0532bcdf4b928fd53e9655c107c2625b49e2d417217ba8d33ea04cc794"
     },
     {
       "id": "114",
       "name": "静音1",
       "path": "stickers/114_静音1.gif",
-      "size": 2263753,
-      "sha256": "57401d84b98ee14006055fdcd2916c7fccf859384ba11d3e9f58e1d91f980872"
+      "size": 2041049,
+      "sha256": "b6cac0819317d27bb387931bb4d7017bff1b1418f88123c3c94cc8efd7ea0912"
     },
     {
       "id": "115",
       "name": "静音2",
       "path": "stickers/115_静音2.gif",
-      "size": 3477555,
-      "sha256": "3ac886ec9b7544357ff2a34076c9a760e4d36b6ceb5c49151ada1472b8a62c64"
+      "size": 3641128,
+      "sha256": "7a7ef1a8a5588f9f7d097be156891f820e5cff3a5c6ee86aa642231f3f0c3a02"
     },
     {
       "id": "116",
       "name": "馋(刀叉)",
       "path": "stickers/116_馋(刀叉).gif",
-      "size": 1514049,
-      "sha256": "d3a13a7a7fbf5973e2433cb38082013ec3eb5bf94c4a9f8eb868fad9db866231"
+      "size": 1402633,
+      "sha256": "3e06ddde1860475815cd21d3255237300b09a4dd953dee0ce2ede04ba915ee09"
     },
     {
       "id": "117",
       "name": "馋(筷子)",
       "path": "stickers/117_馋(筷子).gif",
-      "size": 1520878,
-      "sha256": "29b828fbe22e596bcbb9e13200e8a28deeeb9f8187447387c0ab11d11c8e7cc4"
+      "size": 1422328,
+      "sha256": "74d6ca219fa5f480dc38b9847fc30f5058c54521fd907a8bafd0c51dafefd2cc"
     },
     {
       "id": "118",
       "name": "驾驶",
       "path": "stickers/118_驾驶.gif",
-      "size": 1168504,
-      "sha256": "f47c13cf208dfe68bea2f9c1ce96e3280717650925e7e1250242e17856dbddbb"
+      "size": 1013059,
+      "sha256": "7676daadfffa9081f30c5fb12a8559bbdd4241a92affd19b2f4940f425feb968"
     },
     {
       "id": "119",
       "name": "吃(爆米花)",
       "path": "stickers/119_吃(爆米花).gif",
-      "size": 3766435,
-      "sha256": "ec74072e2602a602e0ca765e8cba7e04e949046da70aeff2b3b14783b6065e26"
+      "size": 3644140,
+      "sha256": "f0149bc24c706594996364b46a77f071a337c5ff07c97ed47a5278700195a49e"
     },
     {
       "id": "120",
       "name": "吃(甜甜圈)",
       "path": "stickers/120_吃(甜甜圈).gif",
-      "size": 9145067,
-      "sha256": "8e95bdb7e2d2df187d55d3ee4c107ac1b305792ad2e60343076f6099d77c07f6"
+      "size": 8690134,
+      "sha256": "0e40ec457585c829d17903fd1e6ee18b0d054cd645be3f6f0f83de167533e20a"
     },
     {
       "id": "121",
       "name": "吃(西瓜)",
       "path": "stickers/121_吃(西瓜).gif",
-      "size": 833206,
-      "sha256": "e2a3106843dc7779a5dead6194612dc4e1ba3a682b706ecc5511102cff62cbca"
+      "size": 688827,
+      "sha256": "a1ffe29c8f555dcc693c387fbc62dabf2027143e21b999d97fb3dc292d67deed"
     },
     {
       "id": "122",
       "name": "干杯",
       "path": "stickers/122_干杯.gif",
-      "size": 2895712,
-      "sha256": "a356b13e12aacac64c33f1ae91e168aabfcad85202e4930545d0503178400983"
+      "size": 2812229,
+      "sha256": "9b5974a5d2163b98f4be7c6ef0686d0642977a822e698cbb3aa3e6917dafa948"
     },
     {
       "id": "123",
       "name": "思考（自信地）",
       "path": "stickers/123_思考（自信地）.gif",
-      "size": 2254295,
-      "sha256": "225975ca5e7e7100d7b14043b745bb89a41d266530ebaf04155e80c9b6990a60"
+      "size": 1989328,
+      "sha256": "b6f9e316d080aa539f74b430ce3a9ecf5c4f7da1b086a210defc09b093c37bc1"
     },
     {
       "id": "124",
       "name": "思考（认真地）",
       "path": "stickers/124_思考（认真地）.gif",
-      "size": 2272777,
-      "sha256": "ad58ffde70159be90d360a4aa300ea7045dde318e357f9315b48189ae82fd3a6"
+      "size": 2170098,
+      "sha256": "436b6f693f54960560aed8e9b4244790444a12ab8f94f90b8ccb6a806c78ee9f"
     },
     {
       "id": "125",
       "name": "打招呼1",
       "path": "stickers/125_打招呼1.gif",
-      "size": 5400149,
-      "sha256": "784c7882e550a4ef3f6b89e457735fb514cc823fb4e299d7ebbcd96f702fa9ec"
+      "size": 5179878,
+      "sha256": "3fe03832288b85ba1aaf97ae7928f3f644b6debddf763a3657327fb3f55c27e8"
     },
     {
       "id": "126",
       "name": "打招呼2",
       "path": "stickers/126_打招呼2.gif",
-      "size": 4530589,
-      "sha256": "6f2fecef674b8e1100030500bb9f0a500bce4cf0530b2d6f2ca491dab10ed8d5"
+      "size": 4027253,
+      "sha256": "6b38387f4dd111be8b39eff794855d9633f4172b61594ab5a04d5b2f77f7362c"
     },
     {
       "id": "127",
       "name": "打游戏",
       "path": "stickers/127_打游戏.gif",
-      "size": 1829016,
-      "sha256": "8ed7ca3851ff0da481e72ce946dde56f62049837acea883a01188f75c1c7d243"
+      "size": 1724321,
+      "sha256": "190a5cb4fd31a1644affdd90c7b07909f982885c662466d2819c1b5c3e744653"
     },
     {
       "id": "128",
       "name": "期待2",
       "path": "stickers/128_期待2.gif",
-      "size": 2915001,
-      "sha256": "d997b92a5bd260ad98e47137a9fe57739a67ebeeb07d6e2548ee63cff69e8a7a"
+      "size": 2819632,
+      "sha256": "14b7c44df143ddcf6f97bf5cd92dc012825e2cfcec2baf45f453213bac66d0df"
     },
     {
       "id": "129",
       "name": "跳舞(Caramelldansen)",
       "path": "stickers/129_跳舞(Caramelldansen).gif",
-      "size": 2805199,
-      "sha256": "3303d96161cb45e91814ba4be7eb6e8604efbd3abcec6d2a020a104ce11903e4"
+      "size": 2561467,
+      "sha256": "5246f9a8cbcdb19b6916949c1e3ec30f2de9b56a277a03501d4d0e95fba35aad"
     },
     {
       "id": "130",
       "name": "跳舞1",
       "path": "stickers/130_跳舞1.gif",
-      "size": 4403808,
-      "sha256": "1285ec72a8152b6fe97af8721be0ce28cbafaa6783c8bf00869c22e60d3c49be"
+      "size": 4270018,
+      "sha256": "0439b60e904e2aa4d1a923336e4d4840384919ef048b908ca5a14f3dc27c3701"
     },
     {
       "id": "131",
       "name": "跳舞(Helltaker)",
       "path": "stickers/131_跳舞(Helltaker).gif",
-      "size": 2204034,
-      "sha256": "222e4dd653beebeb5e14f5297cbaa998ffed0d924d3734f0bdf2222a6c710d8f"
+      "size": 2088469,
+      "sha256": "bee3be9ccaa0f8add7880a25358f0bf9a49acf445a0d6f63d9e974421ef9d511"
     },
     {
       "id": "132",
       "name": "跳舞(低皮质醇)",
       "path": "stickers/132_跳舞(低皮质醇).gif",
-      "size": 2929592,
-      "sha256": "101191fb9a23e8f81db57d600216bceba5a498bc1a3158c41a7becb9b2914b38"
+      "size": 2853246,
+      "sha256": "28f1fd255f1a16a55571e6799b22821ab0a6045edcf64ea5f8ebdad6da9bf43d"
     },
     {
       "id": "133",
       "name": "六七(呆)",
       "path": "stickers/133_六七(呆).gif",
-      "size": 1312880,
-      "sha256": "8937a602a7d8bca15964cf2feb40ae62a97f8fd31db37a66810f0f9a52480bb0"
+      "size": 1206583,
+      "sha256": "fb8553442844ff22a32f2672ae3a6836271166ac41c9555ee834fd51762c4dc1"
     },
     {
       "id": "134",
       "name": "六七",
       "path": "stickers/134_六七.gif",
-      "size": 1340868,
-      "sha256": "1e4d043a1defa731d3346fc4362e0dd57bb76df51310862980b0d9c15c3f13f7"
+      "size": 1227851,
+      "sha256": "3ddabd4a3900297b06f75036b5949531875ba86228817bf038a7dcdfa385e5af"
     },
     {
       "id": "135",
       "name": "刷卡",
       "path": "stickers/135_刷卡.gif",
-      "size": 2233813,
-      "sha256": "7a303cbb65b4611246e0967a0ba723f8e5d2a88cf6afcf26d0d7ca956251266a"
+      "size": 2093268,
+      "sha256": "3d752e817ed701c8805771ef9e90873ac7397c6aa23749c54affd42d77cd5ecf"
     },
     {
       "id": "136",
       "name": "反转",
       "path": "stickers/136_反转.gif",
-      "size": 3043458,
-      "sha256": "4c1acd0b7e0ca4ec0dfd1ea0ef70f33e1ae53f7cee5dc32852d49ce572fc66cc"
+      "size": 2779247,
+      "sha256": "3c10d7844fc689015a627c4b36d1f9961899e0e98d2916f41d0b73960ad2a23f"
     },
     {
       "id": "137",
       "name": "害怕1",
       "path": "stickers/137_害怕1.gif",
-      "size": 440821,
-      "sha256": "948fce3cc1820003641401335af7bd0558c3fa6d7096ad06c5b739020f489f7d"
+      "size": 428762,
+      "sha256": "0a7a4e1b47c91a457968825fc5ac67a7d7c57b2a97bf55bef6cb8ad648a7d1f1"
     },
     {
       "id": "138",
       "name": "害怕2",
       "path": "stickers/138_害怕2.gif",
-      "size": 443635,
-      "sha256": "1eec85ffe2f31e5493c20e2a8e96ac3a619518c72091ea175781c04e70bdeb51"
+      "size": 443208,
+      "sha256": "d3e09f675a0c87819da30ea17982d4fe5d62625fa3780251de5287d00ab50cbb"
     },
     {
       "id": "139",
       "name": "拿走我的钱",
       "path": "stickers/139_拿走我的钱.gif",
-      "size": 2489812,
-      "sha256": "d8cc0f107451b1b51a573e11d5ea1ddf41ceca7cac49109efb6b461ac4e9efc4"
+      "size": 2378370,
+      "sha256": "2de8ef4b1d28c73f09ead4ef1a133ba1fecc74f73a915d75a80c4c1c86b3162a"
     },
     {
       "id": "140",
       "name": "按钮",
       "path": "stickers/140_按钮.gif",
-      "size": 681615,
-      "sha256": "df08b9578d98cbccba42e75d84d558043c0f357c1d6b74e41670e94f2eba6179"
+      "size": 602056,
+      "sha256": "219c413123ec06ff2478cf2a724237351e07d3845823e520eaf9a2d3f3d8f7fd"
     },
     {
       "id": "141",
       "name": "摇可乐",
       "path": "stickers/141_摇可乐.gif",
-      "size": 600495,
-      "sha256": "e44f74c8ec2dc6799197de686a9bc3f5a5046661fcc22a9e1dcc6dc7c9846565"
+      "size": 511863,
+      "sha256": "097238d4d8b3482465ca29091c38e962b9a388b2cd4bc4508977f1044daf94fa"
     },
     {
       "id": "142",
       "name": "礼物1",
       "path": "stickers/142_礼物1.gif",
-      "size": 3907824,
-      "sha256": "85d78482b2fd1367c1a3eef483300b40de6ecbd7327e0d27f2d3e2795301cdf7"
+      "size": 3831443,
+      "sha256": "72983cc4139142d54a8c7c627bf434cf2335372ddbbb069d4ceb9c5323685286"
     },
     {
       "id": "143",
       "name": "礼物2",
       "path": "stickers/143_礼物2.gif",
-      "size": 2892717,
-      "sha256": "aa248e7be30fa994501f5dcf5bb65284fee93f4b3dd79fdfd434882744b84d3e"
+      "size": 2766400,
+      "sha256": "e0bfa83b584469cf13cbcb54d4921bd4cf45f64acc9b5d1cc734b930e05a85c1"
     },
     {
       "id": "144",
       "name": "舞蹈(散味)",
       "path": "stickers/144_舞蹈(散味).gif",
-      "size": 2998813,
-      "sha256": "a678ed4c149d83e9715ccbd77778425c1192eec126bc2ea194367a22152c3680"
+      "size": 2785087,
+      "sha256": "10a0be4b23711557c094d328adad1c2f8be9a0372b2d6b6672c7678bd22d38e9"
     },
     {
       "id": "145",
       "name": "魔法",
       "path": "stickers/145_魔法.gif",
-      "size": 1381289,
-      "sha256": "08391122ebf1e05cea6273d3834534c5fa318db33a4da31944e1dd116e7f118d"
+      "size": 1245476,
+      "sha256": "e469074180cdb6e31a5c6008da2cb8680af02a1527678e1a29d6c0cc0ad37e8b"
     },
     {
       "id": "146",
       "name": "一切都好1",
       "path": "stickers/146_一切都好1.gif",
-      "size": 3404560,
-      "sha256": "617046aec1b433d13f1f2c5c2feeacf384e71cea47e6f721a04d913ab41cb4f5"
+      "size": 2857945,
+      "sha256": "787102eeb8468983b371492e1de8e02b1f86a836b10402586b6613fb63bc1bc2"
     },
     {
       "id": "147",
       "name": "一切都好2",
       "path": "stickers/147_一切都好2.gif",
-      "size": 3367852,
-      "sha256": "92396ec220367f89e366d07543dd4f2f35b5d5ccd6bd37d4deac7f6d2127de79"
+      "size": 2831441,
+      "sha256": "8d008035ce4bff218498912ff7f5f194bbd15e4021cbc910313b9c221f1e5db5"
     },
     {
       "id": "148",
       "name": "一切都好3",
       "path": "stickers/148_一切都好3.gif",
-      "size": 3329614,
-      "sha256": "9a8e7d25bfd384f6ff80ad1e28004e5dc10ff9e3c13d76be27e38a0023b7106f"
+      "size": 2860895,
+      "sha256": "4b877de33123b9ae3f697b324f50fb148eced6c08f1c06dc05e508f34df6a8f2"
     },
     {
       "id": "149",
       "name": "吉他",
       "path": "stickers/149_吉他.gif",
-      "size": 2960976,
-      "sha256": "a913ce278fc3afd2e071a7be279f569cd4cdf23d74943857298c5a0d11399af8"
+      "size": 2780403,
+      "sha256": "eb4212e02359d31d1655e241ab67496e3592b4c84184ea89f01f5bdc0470d3b9"
     },
     {
       "id": "150",
       "name": "墨镜循环",
       "path": "stickers/150_墨镜循环.gif",
-      "size": 2770122,
-      "sha256": "5188fb3a163e6c52187c21223e9f09db6af21751c306afb4b8d733503c61cf48"
+      "size": 2655709,
+      "sha256": "3c998eb890a372fe0db067f6aafb0e7a821500adf29144b91d16ba4710671a7b"
     },
     {
       "id": "151",
       "name": "奶酪糊脸",
       "path": "stickers/151_奶酪糊脸.gif",
-      "size": 2599820,
-      "sha256": "916142ad6843386f48852fc193f1d2248e8ffaf2ce192fc5657d5c9ba48763d4"
+      "size": 2590280,
+      "sha256": "cbe324f691f7b3bc306ad45ec7e86706e2ea7ecc9317df6b4b987ad44612fad0"
     },
     {
       "id": "152",
       "name": "小丑1",
       "path": "stickers/152_小丑1.gif",
-      "size": 3578007,
-      "sha256": "a2b7ef4ca5fbe650208022f91faaa6d9e9f788a3fd7edc5ac026165501878843"
+      "size": 3497348,
+      "sha256": "a5bd43696510732f7fd8929833adc60bf04ccf1f7d9d11029823d9f50719a0bc"
     },
     {
       "id": "153",
       "name": "小丑2",
       "path": "stickers/153_小丑2.gif",
-      "size": 3376395,
-      "sha256": "7c087e7d94ed67d20af6a309d5e389267644e42dec802b468a7c7050de3780b0"
+      "size": 3241046,
+      "sha256": "d83079d16f1fa66f283c2309f7789b363e9529071a9b584abeafb10fbc4a8126"
     },
     {
       "id": "154",
       "name": "折扇",
       "path": "stickers/154_折扇.gif",
-      "size": 2961530,
-      "sha256": "ac2c5b75a1e21159f9f063afcc23e6d339febc6ebec65df2a893d37b4603f6b7"
+      "size": 2691261,
+      "sha256": "49895ed87355eb4c378ca4c3425bcd220cc93b7722c577dba211cfba5e8577a1"
     },
     {
       "id": "155",
       "name": "拖鞋1",
       "path": "stickers/155_拖鞋1.gif",
-      "size": 858836,
-      "sha256": "3171ef62a5a88575a3d882d22070c596a7eeee1daa7feb8113cdf969c45ad813"
+      "size": 718708,
+      "sha256": "bf306135bf3fb0228ba6c32841699a79ed8fc131a98d2c784b39b1115c635e0f"
     },
     {
       "id": "156",
       "name": "拖鞋2",
       "path": "stickers/156_拖鞋2.gif",
-      "size": 5333499,
-      "sha256": "e4ed3c8fad43bc222b7250ad21e91809e44de40ef792999b0078499cd5bfac60"
+      "size": 5268013,
+      "sha256": "b9fea8d29eaef50ae737fb7d72a8d4556c93266aec3b6a5fb5df2dbc3002b749"
     },
     {
       "id": "157",
       "name": "烧1",
       "path": "stickers/157_烧1.gif",
-      "size": 3326910,
-      "sha256": "495eda0adc0014962703a1240b203162a3b2791ad99f4fb3ed011809635fb0d4"
+      "size": 2984125,
+      "sha256": "ff7c3ae338b4fe2cfa86bd2ba4522660386d5cae2851000d517f0b7ebfdf50d3"
     },
     {
       "id": "158",
       "name": "烧2",
       "path": "stickers/158_烧2.gif",
-      "size": 3236507,
-      "sha256": "c20f85d78cf92c572ecd2f2585d55a6a686215bccb8f6538e066669e02a0bc33"
+      "size": 2773710,
+      "sha256": "b11388bae3feb9b461e27591414969e54bb0f5e676296984fa79aa59eb60c98a"
     },
     {
       "id": "159",
       "name": "电风扇1",
       "path": "stickers/159_电风扇1.gif",
-      "size": 2102233,
-      "sha256": "188cbf8e976832f692c886abfa1a648a77c68d9b09e09e41a8559bd0bb1b18dc"
+      "size": 1885326,
+      "sha256": "edb18d326a162111c1aaa67b0cf25f0db277a866db15b95ec19443c52387bfc5"
     },
     {
       "id": "160",
       "name": "电风扇2",
       "path": "stickers/160_电风扇2.gif",
-      "size": 2063064,
-      "sha256": "34b9559d40af2ce8655a7675665162ac0b9a98e9fb5055445be7544f3abc07ed"
+      "size": 1875398,
+      "sha256": "23dd530fbd85158e22110a53fa44f1e4b60d8297f9af39bddef42340d5365092"
     },
     {
       "id": "161",
       "name": "眨眼",
       "path": "stickers/161_眨眼.gif",
-      "size": 3338253,
-      "sha256": "a3fbf8b423eb0d578e3e9cfd5ad9dc1438a5e9dfd188367409c716fecaee5998"
+      "size": 3227304,
+      "sha256": "7ed4363c4984c372d53bdb1e7b0eb6757c3305585a44c611cc12b6b36aac5b5a"
     },
     {
       "id": "162",
       "name": "被击中(Bits)",
       "path": "stickers/162_被击中(Bits).gif",
-      "size": 1716950,
-      "sha256": "35d509d79d54a1f0fcd96fa09a24968b6d2e47c9c71814eeb564d4f8a597ab9e"
+      "size": 1648218,
+      "sha256": "9d16dd2ba21846b9ab3ad6e0ead39bb0e36006c6c182a284276a2f4c2280d2c9"
     },
     {
       "id": "163",
       "name": "被击中(拖鞋)",
       "path": "stickers/163_被击中(拖鞋).gif",
-      "size": 1725609,
-      "sha256": "f872bd9c24ca2431d5c4f23b2794733af86e755ad046567c1438a693c57f726e"
+      "size": 1693714,
+      "sha256": "033fe3c7c604ad5a4e018200253b873d0a7c5d49511dc499386501e0c5fcb8a0"
     },
     {
       "id": "164",
       "name": "被击中(爱心)",
       "path": "stickers/164_被击中(爱心).gif",
-      "size": 1783330,
-      "sha256": "645d984c09521f83c32ada2f8c317774164775db4cfeef1d2457ca49d07bc8bd"
+      "size": 1691832,
+      "sha256": "346b2aa986f3c649a83718ba24e1b74784c4a9688cd4120130ac281d21e0950c"
     },
     {
       "id": "165",
       "name": "被击中(硬币)",
       "path": "stickers/165_被击中(硬币).gif",
-      "size": 1788810,
-      "sha256": "521136e848de77e96e2c40ad538a62b297196f00e531241a8a1553d9e8fc94de"
+      "size": 1696633,
+      "sha256": "2ffb3faf344e105f2eed8ad4fdd961041b32df4965fcb69edc885e57dbcea60b"
     },
     {
       "id": "166",
       "name": "一切都好4",
       "path": "stickers/166_一切都好4.gif",
-      "size": 3369542,
-      "sha256": "9b33b59446749e3ee6da6eb5a031b4e79e8b44a08a5de5c250712f9546132ea6"
+      "size": 2868932,
+      "sha256": "4bdf403bf7ed8cb81af0c4563f354efdcaa7c23505f6833f329f05a7803ad259"
     },
     {
       "id": "167",
       "name": "一切都好5",
       "path": "stickers/167_一切都好5.gif",
-      "size": 3337549,
-      "sha256": "f1d116890a3e362b34d903f8a158a60e9efac600be26f27e370ff92fb0618723"
+      "size": 2834997,
+      "sha256": "ce5ccd9f1ae9ceb97deaaa3f3e8f84a852c56abc3bf41571c95f9d5b2495cadb"
     },
     {
       "id": "168",
       "name": "一切都好6",
       "path": "stickers/168_一切都好6.gif",
-      "size": 3381487,
-      "sha256": "f9634f1e96eccb713ad38eaf87fa0bb42c9f95227cf78cf2f7007cb98001c490"
+      "size": 2874003,
+      "sha256": "1d83915b40ffd09f68eb2ab24364e5c5d7680436f0af1e21e4688ab133fa8a89"
     },
     {
       "id": "169",
       "name": "切（剪刀）",
       "path": "stickers/169_切（剪刀）.gif",
-      "size": 1418131,
-      "sha256": "db15288daced14eebc7b4d849fc39906e425ceecf4a02293438f38cb78eb74c6"
+      "size": 1362287,
+      "sha256": "d2e7526c9c4df837fefeee6a2a249546f3bef7171b3e4177f29bf374d94fad85"
     },
     {
       "id": "170",
       "name": "加载（睡觉）",
       "path": "stickers/170_加载（睡觉）.gif",
-      "size": 9021296,
-      "sha256": "020f160e449e5e17294f946f0d77f1f34309469dfb57377771440a4440e9de50"
+      "size": 8450218,
+      "sha256": "a6540136b3f9ca7410e00265360ce7947ac76927030421a221957e76f4d5ef21"
     },
     {
       "id": "171",
       "name": "加载（茶咖啡杯）",
       "path": "stickers/171_加载（茶咖啡杯）.gif",
-      "size": 9011247,
-      "sha256": "35c474ce94e843a5fef521f4a9cf09f082d01b98d397d0a6f1098769a0924d61"
+      "size": 8692353,
+      "sha256": "b4192f898731ddd3314fb764548b5f4d51de29c752427a7d238c60055eb10ae9"
     },
     {
       "id": "172",
       "name": "加载（马克杯）",
       "path": "stickers/172_加载（马克杯）.gif",
-      "size": 9293497,
-      "sha256": "40d9a3d41e22d5e0479841c32fb5c1dd096f47382b4cb9933941b66c6a230e96"
+      "size": 8715033,
+      "sha256": "872cd8fb6f791442677f29ff43a73ecc53aed8c6f59071a9991da31690380a84"
     },
     {
       "id": "173",
       "name": "吐舌1",
       "path": "stickers/173_吐舌1.gif",
-      "size": 1439135,
-      "sha256": "92aac39e7f0e1bacc7152360de0b283ab4970967b0c2295228f26f5c59af32f3"
+      "size": 1274719,
+      "sha256": "c86608519a9544761c6a56de300162bbb1e9a82e897aa8b0f66a92a89c833b57"
     },
     {
       "id": "174",
       "name": "吐舌2",
       "path": "stickers/174_吐舌2.gif",
-      "size": 1402775,
-      "sha256": "b2c5dc47982b1224d5430e4e57c5b57d352a053c7867aa8986a2b291a4dee126"
+      "size": 1225185,
+      "sha256": "ff3a7a27b42605b09671f476cc729a8adb7026ba9c0ef805c017cdcca1b60c07"
     },
     {
       "id": "175",
       "name": "吐舌3",
       "path": "stickers/175_吐舌3.gif",
-      "size": 1447431,
-      "sha256": "0f11325f8e853d6d63ccc238c54471c04a16ca5d6b694c7e8580fed45530b5ac"
+      "size": 1375039,
+      "sha256": "a4993e3063f470a814388ff75d6c7293725f0b32e5c752e3b60b62b495239dcf"
     },
     {
       "id": "176",
       "name": "吐舌4",
       "path": "stickers/176_吐舌4.gif",
-      "size": 1459743,
-      "sha256": "1cc6681b174e4f859388456fd21233ff3544361c831df67877974c78e3bcf2aa"
+      "size": 1292592,
+      "sha256": "9c899273c83f2a19da6165119d2a9ad534ad394c5129ad6eea5ff63846054d34"
     },
     {
       "id": "177",
       "name": "按",
       "path": "stickers/177_按.gif",
-      "size": 2833128,
-      "sha256": "947e7a5954176f969ff8a4b77cb3b18bac121fef91ab44302746539924659ef5"
+      "size": 2746358,
+      "sha256": "ffca84d2ae03c91b02e45fd269fb2700871e5517d2629a420280215e66f8f675"
     },
     {
       "id": "178",
       "name": "按钮(拍击)",
       "path": "stickers/178_按钮(拍击).gif",
-      "size": 675033,
-      "sha256": "9c08f7684c38a7c795ba6d9abdfee800c69c2ea98a671a31a0f7f2fd53ac8607"
+      "size": 601635,
+      "sha256": "59fe83cf51d78a25566db820bd8807d577a80ee2b4477b2914ade5c3c7da1369"
     },
     {
       "id": "179",
       "name": "挤脸颊",
       "path": "stickers/179_挤脸颊.gif",
-      "size": 1926460,
-      "sha256": "7518aad9ff60772b99af6420dba3533621ca5439f20c85b5bf57e423fe231859"
+      "size": 1762821,
+      "sha256": "676001bf649301ce0289ea1c353f3c4223abfbfb3f59efef197320a05f010b1b"
     },
     {
       "id": "180",
       "name": "揉头1",
       "path": "stickers/180_揉头1.gif",
-      "size": 2150210,
-      "sha256": "a3ff7cfea68f60895c47510d30e22d0e57d2c6bd1a9c802721163eaeffb793f6"
+      "size": 2050194,
+      "sha256": "d9dbb9c7e3abe9fddad57e972d63e01390e3830545943e993eb936e320e68b4c"
     },
     {
       "id": "181",
       "name": "摸头2",
       "path": "stickers/181_摸头2.gif",
-      "size": 788591,
-      "sha256": "e2958d0ae3124e5f6524b5d12bc7b70f59538256b2980c342ae1d0e34dec6ff9"
+      "size": 770412,
+      "sha256": "3d28795404d8e83f92b1590011d6b82f8571d5e8ccc57e7fedda4b12b1431771"
     },
     {
       "id": "182",
       "name": "碰鼻子",
       "path": "stickers/182_碰鼻子.gif",
-      "size": 5243777,
-      "sha256": "78ab3d488f2de1044e824006624dc35e69b3d1bb0a7c7b26a4018176051f8301"
+      "size": 5112756,
+      "sha256": "418f95708fdc1d0bcda69d0392b109d09b9964e1af5aeda3deec40c57d3c52b3"
     },
     {
       "id": "183",
       "name": "礼物3",
       "path": "stickers/183_礼物3.gif",
-      "size": 2713562,
-      "sha256": "f3fcfaf848209172080364147aec17fc7ce7a40378a56ba7a0e40c195369cded"
+      "size": 2612857,
+      "sha256": "9634f4dd0ac7f226cfb973d3f3b1298c61a01994f7d501cfcd9bbfedbdbac21e"
     },
     {
       "id": "184",
       "name": "耶",
       "path": "stickers/184_耶.gif",
-      "size": 1994407,
-      "sha256": "1369fe57eb6600520b5d14348f6718937e2a96d375765db76628ad24d3d468f1"
+      "size": 1705394,
+      "sha256": "bb5aee5aa9dbb1737295bc6b2ba84f94cc2a4ccb521d2139148bf0c628e25295"
     },
     {
       "id": "185",
       "name": "胜利1",
       "path": "stickers/185_胜利1.gif",
-      "size": 2930634,
-      "sha256": "286286cbe2cb67132cff5c357d678e2bf66fb059bd94340b6f6afbb3d4889e92"
+      "size": 2798294,
+      "sha256": "4bc6976446b20cc974814682758364e09837f238197b72d09f969dfa9c6e6a7d"
     },
     {
       "id": "186",
       "name": "茶1",
       "path": "stickers/186_茶1.gif",
-      "size": 3586325,
-      "sha256": "f1b960af7428520409656e72289f0e70c61dbe52935ca4c5140f22c831ade624"
+      "size": 3189371,
+      "sha256": "51fffd1a8b28a54003bbd597900b8d2aa93c5aac7fc0204a5eb8eb75b624a0ef"
     },
     {
       "id": "187",
       "name": "茶2",
       "path": "stickers/187_茶2.gif",
-      "size": 3517953,
-      "sha256": "4887b98b467d936aa58e202d1a80c3db60a2e9d8683422dc4e3a37aa44f35e6e"
+      "size": 3118598,
+      "sha256": "9065b3a96eff375926800ba5eefb9d2a1e7121946a14e833c6f126eac2c9b724"
     },
     {
       "id": "188",
       "name": "茶3",
       "path": "stickers/188_茶3.gif",
-      "size": 6069655,
-      "sha256": "d3c04f5ffbd86f33044f7ca5828e100c31da06cc9682a4aa804b664a72c37e0f"
+      "size": 5712577,
+      "sha256": "79a42a1496be250c030baad4d7e55bc04bf2cefadc322796259fbb2559aa258e"
     },
     {
       "id": "189",
       "name": "书呆子1",
       "path": "stickers/189_书呆子1.gif",
-      "size": 1841978,
-      "sha256": "017fea4eb0c4061004ae8283733e25289747eee57edec6cbb13b5d1d848cdd4c"
+      "size": 1808738,
+      "sha256": "10b3e37797058d22795abf444c023948d59bd4c483a94ad98264cdc96823eb7c"
     },
     {
       "id": "190",
       "name": "书呆子2",
       "path": "stickers/190_书呆子2.gif",
-      "size": 1919879,
-      "sha256": "b3f43df2d5e6d5608834dedc1b767df98badbf6b25def2c8e1bc1950a41aa43f"
+      "size": 1844874,
+      "sha256": "c13df7341db0652a2e35eff3a521e78c526defc4369aad77ef82004bfe9e80e8"
     },
     {
       "id": "191",
       "name": "书呆子3",
       "path": "stickers/191_书呆子3.gif",
-      "size": 1927223,
-      "sha256": "39eacc145fd4289a8352e1f6124c0faecf1a56aeb4d64c081d18138d9356ad4f"
+      "size": 1852990,
+      "sha256": "7957007f1253f41e5ad4dfd62ce0c55ca727c62185ae865d123c37fe7f1635ef"
     },
     {
       "id": "192",
       "name": "停止",
       "path": "stickers/192_停止.gif",
-      "size": 2052826,
-      "sha256": "74493ff47e6ef5ae917d8d740e5846b67996a607bb8a19e3049af16d600b74a0"
+      "size": 1970156,
+      "sha256": "7dc8844adab8733d6910de3fe251b6839a0add53a0eeebd49a7bcc2a75dfdd32"
     },
     {
       "id": "193",
       "name": "害羞3",
       "path": "stickers/193_害羞3.gif",
-      "size": 870906,
-      "sha256": "31f349ec09f55319f292460e45b245b3a34e17f4f927a304d3201bd3514e9188"
+      "size": 841791,
+      "sha256": "af64293f090ea23e54258bc71f82f553d64aaf2ea45643505d73bc67754f3b5e"
     },
     {
       "id": "194",
       "name": "摆动1",
       "path": "stickers/194_摆动1.gif",
-      "size": 1790552,
-      "sha256": "1d200875e666454c4ef304a88fdf7f1b0bb890d4bd85ec203e4c1b2b71394431"
+      "size": 1754390,
+      "sha256": "83775fcdacc1419b0edf37120b5ada9b50eb5950fa5bad40e98ba112f6bd8ae1"
     },
     {
       "id": "195",
       "name": "摇摆2",
       "path": "stickers/195_摇摆2.gif",
-      "size": 1369509,
-      "sha256": "d134731c77c91265cc264709704511a33fa235af6a91b2e2c2d4fa96ee6016a4"
+      "size": 1319732,
+      "sha256": "06303e60301c746d3634cdf02ef2c4eff09c74e66c66e1f23670e057f1ad04ec"
     },
     {
       "id": "196",
       "name": "期待3",
       "path": "stickers/196_期待3.gif",
-      "size": 2832096,
-      "sha256": "722748febec0cefe53297b9f0b8dc1a613b778aacd1870617b754099a3c6872a"
+      "size": 2693846,
+      "sha256": "23e4e5bfb5604f8f365c631b8ce634e2db0fded675fbfdf2a5b18a3f59fc1922"
     },
     {
       "id": "197",
       "name": "枕头(舔)",
       "path": "stickers/197_枕头(舔).gif",
-      "size": 732388,
-      "sha256": "c79721424d63e7e8ef20995d983f3f70e88b64a584943e0f5b3e1a32a444a7db"
+      "size": 710239,
+      "sha256": "d4998c1d4ddd99232915867eb4e292f155532bc400ee69384691b1a87fdf2dc6"
     },
     {
       "id": "198",
       "name": "枕头(蹭)",
       "path": "stickers/198_枕头(蹭).gif",
-      "size": 741768,
-      "sha256": "905cdba15e0a23689f103909c6450f7df9acbe9d8b923426d8b4d0a85a582ee7"
+      "size": 718603,
+      "sha256": "f0562ae2c16781146559ce8621dc32e1fad25b30f29b294d2f17d87620f39baf"
     },
     {
       "id": "199",
       "name": "枕头(蹭2)",
       "path": "stickers/199_枕头(蹭2).gif",
-      "size": 727509,
-      "sha256": "cee01dcf5d5f5ed8c42808b3119a835889fa3776ed1d9880de65e6e8a234762f"
+      "size": 703091,
+      "sha256": "42cb6093d38c687af3f9fb5268adfe891ff1aff0841770558f552221c60e6a05"
     },
     {
       "id": "200",
       "name": "眨眼1",
       "path": "stickers/200_眨眼1.gif",
-      "size": 2724313,
-      "sha256": "00b171e86ace12d3cbcde4f93df5fd7303fb6a3d7fc40dd2f5d1641ec6f61556"
+      "size": 2627666,
+      "sha256": "cc04b76e04f9af8974df04a51d14ec7be7c66d2433778c3ba71f896006033c4f"
     },
     {
       "id": "201",
       "name": "舔(冰淇淋)",
       "path": "stickers/201_舔(冰淇淋).gif",
-      "size": 859079,
-      "sha256": "36299374a95aa1b72a8d0a2b8504d68d94d7c85785714bbffcd0feb4abd7e685"
+      "size": 829642,
+      "sha256": "52f1bc002511058351425d5b1b0282450a9e5fcacebd56a05b9217cfea9794e4"
     },
     {
       "id": "202",
       "name": "舔(棒冰)",
       "path": "stickers/202_舔(棒冰).gif",
-      "size": 861309,
-      "sha256": "754bb4bd0e9c6b6d81f81390f97f73e7b03c2648b22f9e8c085dd17fde0c59a6"
+      "size": 831599,
+      "sha256": "2f9fc49aa887d14ff5d24d7cd1a2f16969a0202561198688cffc94958b4734ae"
     },
     {
       "id": "203",
       "name": "补水",
       "path": "stickers/203_补水.gif",
-      "size": 396529,
-      "sha256": "7d9c16a3dba27bd9bcd9ec256b0d198a4e09d1e199e5a67814d3a3d254fd940a"
+      "size": 375942,
+      "sha256": "c01c65cdb6e5942803f89f95d3de85c543fa5e49de89493c41b4741b38488839"
     },
     {
       "id": "204",
       "name": "音乐1",
       "path": "stickers/204_音乐1.gif",
-      "size": 2322118,
-      "sha256": "21a2f39b89b175cc4664bcaefb2f272f78acd6fa91d3b56f5fb7d3446dfa383e"
+      "size": 2255811,
+      "sha256": "933de8ab0673780218b2f54aecaddac2431f61a52413962ff2092aea4bfdcb1d"
     },
     {
       "id": "205",
       "name": "音乐2",
       "path": "stickers/205_音乐2.gif",
-      "size": 2270107,
-      "sha256": "1916fb64e635ee612fbd824f9db88a8ed110db1d9b9e3efe053112606d05bd27"
+      "size": 2225913,
+      "sha256": "2844d360d4bdc21075f3ac8b754b177c5c6818fb4953ca5e332eb91f3f43e07a"
     },
     {
       "id": "206",
       "name": "音乐3",
       "path": "stickers/206_音乐3.gif",
-      "size": 935447,
-      "sha256": "9a2f431977f4f7f3cebe2de48b6c7dfa69f15513fb71740aee89c6cb1aa5c75c"
+      "size": 909826,
+      "sha256": "2cfeccbdaf4c16700692ec9dc986ef92f7326b873454db62c98543ed16e6616f"
     },
     {
       "id": "207",
       "name": "饮料(能量饮料1)",
       "path": "stickers/207_饮料(能量饮料1).gif",
-      "size": 577213,
-      "sha256": "aaba8573c4279eeb040df7d6d6e4d581546d54c57953e3240932da68daddd80b"
+      "size": 554929,
+      "sha256": "b36b03a78705edef4e073dfd48efb57be48f9948f32725104c423e6ef4a82b78"
     },
     {
       "id": "208",
       "name": "饮料(能量饮料2)",
       "path": "stickers/208_饮料(能量饮料2).gif",
-      "size": 1727372,
-      "sha256": "213ea60bb0444fabe0fa3036aa48406365a8400bd99a9f89863280d682fcf1e8"
+      "size": 1689224,
+      "sha256": "3d92a84b8ea3d4286abb25c60a8db11b49dc5a853fd5b536de12de8db2ab8a42"
     },
     {
       "id": "209",
       "name": "书(脸红)",
       "path": "stickers/209_书(脸红).gif",
-      "size": 4621567,
-      "sha256": "e88ce6abb6241771c8c27c8752de065aaaed8678bd4a5da256a8b01a0f9c63eb"
+      "size": 4532351,
+      "sha256": "578836f57e078bab08de3d085d0aa374455f913959eff49cd3c4f9eee88624db"
     },
     {
       "id": "210",
       "name": "书(阅读)",
       "path": "stickers/210_书(阅读).gif",
-      "size": 4553417,
-      "sha256": "e57fb1d7211b5ffc3cf0f9522534aafa2c5717b8f574ccd033a373679da7b982"
+      "size": 4432074,
+      "sha256": "782b6ae310aa98cb567aba3532893bb978559ebbe0e36ca9d0dc47c157f7001f"
     },
     {
       "id": "211",
       "name": "南瓜",
       "path": "stickers/211_南瓜.gif",
-      "size": 1557574,
-      "sha256": "9c0d06bdd3bfbb559789069721f9913ac3f29821c8d38656706bed0b72861491"
+      "size": 1543759,
+      "sha256": "b7aadfcb8eb22cd74113dfd5404867fb06e8f682dde7ac436f8eb5849080a9a8"
     },
     {
       "id": "212",
       "name": "受伤",
       "path": "stickers/212_受伤.gif",
-      "size": 917428,
-      "sha256": "29412b0723837fd7663fec130657c7944b5ed1d687210acf9b040d4d42886ddf"
+      "size": 881131,
+      "sha256": "665909f1ad37f7f0076c64c05df794c629fc7ef05d19bf59122cf0bd204e90bd"
     },
     {
       "id": "213",
       "name": "吹鼻子",
       "path": "stickers/213_吹鼻子.gif",
-      "size": 2720687,
-      "sha256": "71585b675ab60e3ba4eaa14a2f58be19a074143ea533f7f5581a17ec93fd4b83"
+      "size": 2646458,
+      "sha256": "d4bed3b5de2d22f41d9e3612f13ffbf35b89ef89018ef45660d05db6969be836"
     },
     {
       "id": "214",
       "name": "咬1",
       "path": "stickers/214_咬1.gif",
-      "size": 3377398,
-      "sha256": "82e8b2727fd8de3a4dbe874277b1aaf923eeebabe48a2964ed266a89abbee3cf"
+      "size": 3347106,
+      "sha256": "51da53f917f2528627e5b41892419bb65e1a98254d7e3c2bcf9e809ae66cafdd"
     },
     {
       "id": "215",
       "name": "咬2",
       "path": "stickers/215_咬2.gif",
-      "size": 760481,
-      "sha256": "a6790d7cc1a1931150f62a6a19c0b08f7d3b78f9d2ac3321c0d0d117639f7c1e"
+      "size": 743414,
+      "sha256": "fd8a19c80c815780ee9a32c1b3ea12bd94467ccc72e1644ccf90b7432a65a486"
     },
     {
       "id": "216",
       "name": "害怕(十字架)",
       "path": "stickers/216_害怕(十字架).gif",
-      "size": 3365413,
-      "sha256": "3786e607b801bdb22a4de7e916769804febeb3a51290a119191da2da445b0f31"
+      "size": 3227775,
+      "sha256": "89c5e233dafda9a7caf5f1a3b81dd3de34575715407f157c82eeac08609828c4"
     },
     {
       "id": "217",
       "name": "拍桌(右手帧)",
       "path": "stickers/217_拍桌(右手帧).gif",
-      "size": 697403,
-      "sha256": "96e8de666a6323474763812110ca36aa714e4ee10a943b26d651a4de501bb528"
+      "size": 650971,
+      "sha256": "22c2e70416f64d77b88df965620d9ce410988d0ed977290a1bdd5ed7283df33d"
     },
     {
       "id": "218",
       "name": "拍桌(左手帧)",
       "path": "stickers/218_拍桌(左手帧).gif",
-      "size": 687049,
-      "sha256": "7345cd1e5a503daddc69a30bf06833c3b6f2f32faa76503f6e39ce65f2114b3f"
+      "size": 641249,
+      "sha256": "37d594ad073453174348a6abceb1102e171f0822b646ee510d79b1f504ee3617"
     },
     {
       "id": "219",
       "name": "拍桌(帧)",
       "path": "stickers/219_拍桌(帧).gif",
-      "size": 694867,
-      "sha256": "ee77c74f595a1b0879a949cb8ad79d8c3acc3405626bd36c5467a46039d014d9"
+      "size": 658343,
+      "sha256": "dd5ed5e128dfaddfcd4a890f53977802000fa45e400ee8407dce4e881d97710a"
     },
     {
       "id": "220",
       "name": "拍桌(平滑)",
       "path": "stickers/220_拍桌(平滑).gif",
-      "size": 669844,
-      "sha256": "af18f5bf03dc2a8dce91cd5fbd700b6a8a90c5fa7c26b6ae4f5f2d1a51bc4c0e"
+      "size": 651354,
+      "sha256": "717eb85c8479f64104b40161439c3216ea2cdaf7bd6b925d7b3704da020cbccf"
     },
     {
       "id": "221",
       "name": "汗水(擦1)",
       "path": "stickers/221_汗水(擦1).gif",
-      "size": 1604612,
-      "sha256": "a53103eac90dcd03110dd742a10aa9fcf1f9682e93abddc7e2acfc0fd017c8db"
+      "size": 1547536,
+      "sha256": "c9cc96d2a6f93b1ee100d80ed7638776d5e4ea700127e188d0200c8c1bd2cdba"
     },
     {
       "id": "222",
       "name": "汗水(擦2)",
       "path": "stickers/222_汗水(擦2).gif",
-      "size": 1575896,
-      "sha256": "eace035d2bfd9b6fedb2bb4ed7fb4e7cf404a1bb386533964e53783e915c8911"
+      "size": 1516719,
+      "sha256": "1bd903e13258df2173b30977905b3ceb0d36160b83d2e8117c2796489d813b2b"
     },
     {
       "id": "223",
       "name": "生病(床)",
       "path": "stickers/223_生病(床).gif",
-      "size": 4008167,
-      "sha256": "dd915c19a488d541d16d617a9855d900e05c4f57869ae1765e42a2cb0ead1472"
+      "size": 3912823,
+      "sha256": "6413df0b7cf5934f95922d52581c2b7d5578fecf2996083a83496a923227dc7c"
     },
     {
       "id": "224",
       "name": "生病",
       "path": "stickers/224_生病.gif",
-      "size": 3159355,
-      "sha256": "cd90e98c407aa2fe79d7f06477987d21ee9bfc2d06d7905160bf206e16dcf428"
+      "size": 3105362,
+      "sha256": "ed7c46c917e3a63435cb8fcd5085c628df8e0a03cd883581a690820a8373ef44"
     },
     {
       "id": "225",
       "name": "电池(低电位)",
       "path": "stickers/225_电池(低电位).gif",
-      "size": 2708111,
-      "sha256": "a223d666436d9f2747319021602593c9411e544ac349ea0b5aa421bb9fddd7ef"
+      "size": 2662186,
+      "sha256": "b75f1374515179d2bfe342b020812860347965a55040054f475dcc4fde80ce2b"
     },
     {
       "id": "226",
       "name": "电池(充电)",
       "path": "stickers/226_电池(充电).gif",
-      "size": 2733443,
-      "sha256": "740dc7ec270da0a673a8a289bfc13a9651f253ee56440cd26c7ffb3bfc86c71e"
+      "size": 2676815,
+      "sha256": "a4e3c6e7a45312430ceaa80873802dad2d90b3fe32c44f48d0c84a7b302ce8db"
     },
     {
       "id": "227",
       "name": "画画(普通)",
       "path": "stickers/227_画画(普通).gif",
-      "size": 1681316,
-      "sha256": "6bdfee3898b282933f799a40111567a989d204ef6cf92275d3570d3075cf5ce3"
+      "size": 1633248,
+      "sha256": "c9a0c8a53574635e0f9f3413bdf11771af9417f55d4e4e1f9c3012918d4c75f6"
     },
     {
       "id": "228",
       "name": "画画(生气)",
       "path": "stickers/228_画画(生气).gif",
-      "size": 380015,
-      "sha256": "90d21f1962087f7934e0db918ac972f6f2b53c82508141a5d5197d631db8364d"
+      "size": 373878,
+      "sha256": "d909aa5065a6c2638a1c3da3154d9e18c976a06b3041a1e992a222d46bb99e91"
     },
     {
       "id": "229",
       "name": "画画(疲惫)",
       "path": "stickers/229_画画(疲惫).gif",
-      "size": 2801941,
-      "sha256": "8cf8dc51be8641ac459bb2b109233669dae4a0fce4bbd2c13cc0cfb5c5253d03"
+      "size": 2724247,
+      "sha256": "a8f80fba3980c6f66a97fa63b3781f4e85e2e65ac15defaa9a15614c35022e55"
     },
     {
       "id": "230",
       "name": "紧张3",
       "path": "stickers/230_紧张3.gif",
-      "size": 1706193,
-      "sha256": "25631e61bdea15fe01c0bceccc13dd76de61393916cd169ba7f16c28a3a06cdb"
+      "size": 1659463,
+      "sha256": "dfad3d91ef4686c297c95300f9217091110baac32cef75e98748171517188638"
     },
     {
       "id": "231",
       "name": "脸红1",
       "path": "stickers/231_脸红1.gif",
-      "size": 897705,
-      "sha256": "f1b559309d1a8864d57d83484f58195865dc2deb4499337fbbd7ca6c775577d8"
+      "size": 860318,
+      "sha256": "88c8667325222e5c967a8eb2929ebdf41501ff2e4eddfd54d785ae32c5882f85"
     },
     {
       "id": "232",
       "name": "脸红2",
       "path": "stickers/232_脸红2.gif",
-      "size": 904194,
-      "sha256": "2b445c5b7c30e3caaa4ca76fc34a885551fba21ed1e63624173229936b9270c4"
+      "size": 883259,
+      "sha256": "3c789487b4585cc22c4e4bfab298a49c3e72151ec62ac26f9ef60be273965c23"
     },
     {
       "id": "233",
       "name": "锅(搅拌1)",
       "path": "stickers/233_锅(搅拌1).gif",
-      "size": 1111162,
-      "sha256": "ecd1ad3ad70754b610d5f3071d60a2a6189fa1c701eb72628776cff00cd131d0"
+      "size": 1093657,
+      "sha256": "18707e198746d8cc0015dfbfb6ca3af667b1f6ad4ac9aadffc26eb0a834d3f7b"
     },
     {
       "id": "234",
       "name": "锅(搅拌2)",
       "path": "stickers/234_锅(搅拌2).gif",
-      "size": 1391152,
-      "sha256": "b52354b8de0f7370a62bd20f4e81ad33ecbfcc6d9047df3b6170a3cb06dee214"
+      "size": 1322854,
+      "sha256": "f9a087862e07d0673104561c2b52410ae780db77af24d5cf1d3c7e41f7a27f60"
     },
     {
       "id": "235",
       "name": "锅(魔法1)",
       "path": "stickers/235_锅(魔法1).gif",
-      "size": 1121805,
-      "sha256": "d8590fff6023efffaba6b4f7a70eafcb0a5746ea43b1c2fca771f0a9fdfe3a1c"
+      "size": 1096121,
+      "sha256": "8cfc86eb0e8417b4d36af0c3aebaee6b2bf68de0f44e883f53c3ee7379956dc5"
     },
     {
       "id": "236",
       "name": "锅(魔法2)",
       "path": "stickers/236_锅(魔法2).gif",
-      "size": 1392516,
-      "sha256": "7f2b9886e14470c3c2841bca44acac9ff55d8390881c8ea8ae48d59c146f84a7"
+      "size": 1329076,
+      "sha256": "dc269375b7e5a2bec7cfa91dea1e67fd521597f5735ee89fad4dc92149862221"
     },
     {
       "id": "237",
       "name": "吃(姜饼)",
       "path": "stickers/237_吃(姜饼).gif",
-      "size": 946660,
-      "sha256": "63290b2b67647976877854bd85126ea0462842e4cc18bdb18efd246d4b4dc84c"
+      "size": 913891,
+      "sha256": "9ff6fca6179008873dfcf2385c09b56a70810ec0f5a53bca8af538f79ff0e11f"
     },
     {
       "id": "238",
       "name": "干杯(香槟)",
       "path": "stickers/238_干杯(香槟).gif",
-      "size": 2345612,
-      "sha256": "816524170c269b00db1916b5d17f22ae0472a93693a9282de7069a4fb0209a0a"
+      "size": 2314788,
+      "sha256": "251befec6b72a1f019b213abe446cea76204d8d6e97f0b3385ddc4c4da9f3fea"
     },
     {
       "id": "239",
       "name": "打扫",
       "path": "stickers/239_打扫.gif",
-      "size": 1826948,
-      "sha256": "87c9861c967db43ecf8f014bd3ccae73cc26544131c021e45547d5f7afb3df01"
+      "size": 1799549,
+      "sha256": "9637578c298133645cbe436d83c911797922778c9d33da5c84c9c8c117c1f4c9"
     },
     {
       "id": "240",
       "name": "扫帚",
       "path": "stickers/240_扫帚.gif",
-      "size": 1694044,
-      "sha256": "680939d649c28056dec1631c081434a2bda63401cd98ed585bc381b3dceea456"
+      "size": 1673810,
+      "sha256": "8f513f14f2a4149b820e271f8014e4bcd4f22c1a599cfed81ca27a5fef66e147"
     },
     {
       "id": "241",
       "name": "捶打1",
       "path": "stickers/241_捶打1.gif",
-      "size": 1360851,
-      "sha256": "5a7a601d36d0284eb28d59fe5c3fc9ab18f2332bee962b3b64736a6c3b8906e0"
+      "size": 1331585,
+      "sha256": "d6e19747db939830366b4ca82ff9b8580715a8c41bdba43374be738e3b6a4b4e"
     },
     {
       "id": "242",
       "name": "捶打(生气)",
       "path": "stickers/242_捶打(生气).gif",
-      "size": 946033,
-      "sha256": "27363f968d48c2e38adc3aee5cc09c4bc10f3382ce1f2dbdfcbd5912ae007e3b"
+      "size": 915795,
+      "sha256": "bd4ba31f67392bfa2b74a741757d46c367770c0c3aeb8cf985518c7dad4cc862"
     },
     {
       "id": "243",
       "name": "捶打(病娇)",
       "path": "stickers/243_捶打(病娇).gif",
-      "size": 1146506,
-      "sha256": "db48e0e923cad7a14d0164d14b54a12b3cac2155454398ac8633734402afb137"
+      "size": 1120292,
+      "sha256": "b0567d57d3777d6cb4958a47d1a2172abc7d6dc4660c953e836b32c9758e19e4"
     },
     {
       "id": "244",
       "name": "揉(吉祥物)",
       "path": "stickers/244_揉(吉祥物).gif",
-      "size": 1296388,
-      "sha256": "50f2b2a665978292e8357298090621e05c0168d7e80f6296bdffee0e59ea7970"
+      "size": 1425180,
+      "sha256": "d80a45129fd2bcd1da8e2e3ca485eb0b9832dab43e67f4e6f09f099e3dfceea0"
     },
     {
       "id": "245",
       "name": "敬礼(严肃)",
       "path": "stickers/245_敬礼(严肃).gif",
-      "size": 1894003,
-      "sha256": "fc4af3c4f41784d532184d54a6ba3dbfefc202f1fe7be3fbee1c8c548f56631f"
+      "size": 1860531,
+      "sha256": "1e9f62c9d1e21a8be4c6d876c149b9ebcbfe53c2102fc4ce62169ba93d68440c"
     },
     {
       "id": "246",
       "name": "敬礼(慢速)",
       "path": "stickers/246_敬礼(慢速).gif",
-      "size": 2749784,
-      "sha256": "9f2ca3dfa7cd9578f94236533edf2227f423dc27a57595d831bc6541ea0c7585"
+      "size": 2705061,
+      "sha256": "08d27f73fcc9dc33a716bedd1afcceb10d136bd2dc8fc4cb499f6b6a8f70db7d"
     },
     {
       "id": "247",
       "name": "敬礼(活力)",
       "path": "stickers/247_敬礼(活力).gif",
-      "size": 1895406,
-      "sha256": "b118dc99f7e6525771f87f8c21bb0250d17985f13ddd049785148cf6b79909b2"
+      "size": 1861025,
+      "sha256": "75f278c3b578c7dd99d6dd863bc8b288f1f9d4e78c3e1fd54cf5f717a1de1ddd"
     },
     {
       "id": "248",
       "name": "新年(横幅)",
       "path": "stickers/248_新年(横幅).gif",
-      "size": 1896133,
-      "sha256": "f04fac6c106c1d20f6d8c91b3e7ff1a4cc3ba7eb9984271d64f13b173d6a14d0"
+      "size": 1870233,
+      "sha256": "0e27c118175adaab7155ebc285be11ca5c8bcf8525c6670ef4bc14edc5240e71"
     },
     {
       "id": "249",
       "name": "烟花棒1",
       "path": "stickers/249_烟花棒1.gif",
-      "size": 1793811,
-      "sha256": "f2158ee3b6cbe6fb3eafe4823b3a2292ce3b1f12ff4e51a9e991445f00fd6b65"
+      "size": 1726222,
+      "sha256": "10ce282660a0d544fdc4ec1f46c3edeb5cbcb3dcf2ae7ec5b4ddba76b556f667"
     },
     {
       "id": "250",
       "name": "礼物4",
       "path": "stickers/250_礼物4.gif",
-      "size": 2064164,
-      "sha256": "a1a0c1554c71af5f891537f5439624d4098c8d6547285bd2c56aac0016482b34"
+      "size": 2020980,
+      "sha256": "cf0dbd80dd5b88e72a75362358dbe8dba9e779d2e039c0cd658454cc5be2ba57"
     },
     {
       "id": "251",
       "name": "礼物5",
       "path": "stickers/251_礼物5.gif",
-      "size": 2831271,
-      "sha256": "d6a3d13e7aa54eeb780e3be4d44a71aeb73e9735dee20ddf2538974234746c34"
+      "size": 2795234,
+      "sha256": "ccb259cfa44d98d8559338e580ecb38b9cb8bf78d993c120cda3adc3fd81c395"
     },
     {
       "id": "252",
       "name": "祈祷1",
       "path": "stickers/252_祈祷1.gif",
-      "size": 1683520,
-      "sha256": "cdf79aaeac8544fea32d700169be50b71c38bfddb42b598982d07263578c1c30"
+      "size": 1639990,
+      "sha256": "0c698250e7a2d03ad512f334fb5e4bea63026d99d29e7e1f3ac563bf46c484df"
     },
     {
       "id": "253",
       "name": "祈祷2",
       "path": "stickers/253_祈祷2.gif",
-      "size": 1696609,
-      "sha256": "ee6bcbbaeb4d2a377ad3e6aacfda2c7c28910202ec57d77bf306fcb6ba8fcafa"
+      "size": 1657671,
+      "sha256": "25260cc9fde7be3dd455c9bd5a2674e29afd850a209b8cbdf8ae7c5e882b5719"
     },
     {
       "id": "254",
       "name": "祈祷(Cry1)",
       "path": "stickers/254_祈祷(Cry1).gif",
-      "size": 1661121,
-      "sha256": "57dbfba2f9e2729cda86f363a101ea229bb93d1f007b2d7665c1e8ea5c1ff69c"
+      "size": 1613488,
+      "sha256": "2f4e3cf999e904459bda631748f8b5028392911c46880234040d67d97d0118e5"
     },
     {
       "id": "255",
       "name": "祈祷(Cry2)",
       "path": "stickers/255_祈祷(Cry2).gif",
-      "size": 716595,
-      "sha256": "3001274b082e56d475bfd12d613e672a13cdf7165af2756fdbc55cbce7bc3db1"
+      "size": 663849,
+      "sha256": "64538f6ef6e142a46c853cea844ff65395963bc76d1c818f14309e2f9d280c80"
     },
     {
       "id": "256",
       "name": "祈祷(祝福1)",
       "path": "stickers/256_祈祷(祝福1).gif",
-      "size": 909766,
-      "sha256": "51aaf832af73557f9128bec266aec8e84fada42f9a0d907094e77e9f5f84ecfd"
+      "size": 883579,
+      "sha256": "e4a7f4100a6d3796c71b37e83cdb3478ebbe68ef3d5e5a1d732fa2a43d010aad"
     },
     {
       "id": "257",
       "name": "祈祷(祝福2)",
       "path": "stickers/257_祈祷(祝福2).gif",
-      "size": 1343783,
-      "sha256": "bed7145fb41adac177b0f1f613aa37fcf3a01de2d1859d39388a31cf5ec0ed14"
+      "size": 1284219,
+      "sha256": "afcd31d9e096795201ac8d3c502b36caa6b7cede0b42b081f61fdf0e3fe27eb0"
     },
     {
       "id": "258",
       "name": "穷(钱包1)",
       "path": "stickers/258_穷(钱包1).gif",
-      "size": 1324522,
-      "sha256": "24a09725eae1dd73adee34b3dccc26810a6f1ed5928eb5f0a30339bbb77bd167"
+      "size": 1288627,
+      "sha256": "f948baccdf78ae78b988ef394de7849fa1c329806649f7452b41844e123f243a"
     },
     {
       "id": "259",
       "name": "穷(钱包2)",
       "path": "stickers/259_穷(钱包2).gif",
-      "size": 713964,
-      "sha256": "c97eb852f4e20aa7cb7cf5407efff1a70c10659f22197c02851da2f77179b8bb"
+      "size": 691581,
+      "sha256": "b64962a5888a127f5217d6f0b752851eb66bd1f998ef517528aa1b666275ddfa"
     },
     {
       "id": "260",
       "name": "穷(钱袋1)",
       "path": "stickers/260_穷(钱袋1).gif",
-      "size": 1291710,
-      "sha256": "17b1bede0323beabf0fa13ba3872f12cb3d92de409a38081ce53dc5f0ea17a59"
+      "size": 1270498,
+      "sha256": "94eca1344ebda29b908ae94fb6ad9b39a7610238313b8f9e09ae609095d8702d"
     },
     {
       "id": "261",
       "name": "穷(钱袋2)",
       "path": "stickers/261_穷(钱袋2).gif",
-      "size": 696648,
-      "sha256": "a87eda72dbecc464aea007124a75cfb185753b29720e0f06c5ee71566265c0d1"
+      "size": 680303,
+      "sha256": "43ffe5e56b5de1b76fdb6c1e64db9a36569e02ef970c9aa4f534d46477299f61"
     },
     {
       "id": "262",
       "name": "舒适(吉祥物)",
       "path": "stickers/262_舒适(吉祥物).gif",
-      "size": 2210926,
-      "sha256": "186608c58661f427e304242a983004a4dce1ab4e4a7c70e75ae8468d165abfa3"
+      "size": 2393452,
+      "sha256": "5140f5b12bd944f2b356a3b88078cca4a238ea5da81683fff31ac805ec592104"
     },
     {
       "id": "263",
       "name": "舒适(姜饼)",
       "path": "stickers/263_舒适(姜饼).gif",
-      "size": 1125954,
-      "sha256": "953379d5ff4e742b381830f2134b8cf53d6f0f032dd76f172d3be4d1efe00dd6"
+      "size": 1102023,
+      "sha256": "de0a0849e3298086d4d11f1734614b3ed0ef4b885f5caa24c937098ccd3c0c40"
     },
     {
       "id": "264",
       "name": "舒适(茶咖啡杯说教)",
       "path": "stickers/264_舒适(茶咖啡杯说教).gif",
-      "size": 763502,
-      "sha256": "2ff9654b25ca7cb7200d33cf12ad7f888a980180a3c8c338a0b281edbee997e9"
+      "size": 749885,
+      "sha256": "1ca45a801acb67911bc32fdfeffafe9bad01b7e891003d14cece5014b87aea5a"
     },
     {
       "id": "265",
       "name": "舒适(茶咖啡杯说话)",
       "path": "stickers/265_舒适(茶咖啡杯说话).gif",
-      "size": 766128,
-      "sha256": "23018c668a4ca37aa215a143a8f8542d6f1b1f6e6442151fa7c8d784a67ab926"
+      "size": 750427,
+      "sha256": "7eaa4813326f373a29f4bc6835894df4f7fa64d83b75b7f7faf525771b78299a"
     },
     {
       "id": "266",
       "name": "舒适(茶咖啡杯闲置)",
       "path": "stickers/266_舒适(茶咖啡杯闲置).gif",
-      "size": 2276485,
-      "sha256": "b4a3ad3dad1f37f64653486b85f514380990a2fd89a18794adf87cb68b098350"
+      "size": 2263443,
+      "sha256": "dd8611186ca456bfcd935d92928be4ef06f4c57b49e621940fc87c7f3e9cd5e9"
     },
     {
       "id": "267",
       "name": "舒适(马克杯说教)",
       "path": "stickers/267_舒适(马克杯说教).gif",
-      "size": 756038,
-      "sha256": "ac03aa0a7bafd599b0e63cbb35a4da8555d87f3e901d34670570b7ee6cc2f05c"
+      "size": 745211,
+      "sha256": "10c3889f05085cf422b21b55191be9afc2739459c408762da29678ff42d87dd2"
     },
     {
       "id": "268",
       "name": "舒适(马克杯说话)",
       "path": "stickers/268_舒适(马克杯说话).gif",
-      "size": 749831,
-      "sha256": "2ccba5a4cc25b8f1ddde1a7f8596b7cbb1319365a294c0e2511793d7dfac77a5"
+      "size": 748378,
+      "sha256": "21399dc485b2ac27da00472a5ce099b020b3ec61b2da2c61e882245b0e206be6"
     },
     {
       "id": "269",
       "name": "舒适(马克杯闲置)",
       "path": "stickers/269_舒适(马克杯闲置).gif",
-      "size": 2264797,
-      "sha256": "008daa35545b8c88b48f0e877d65940e1e85dbcbfb64c44f2fe1d6ecc42dc9ba"
+      "size": 2239043,
+      "sha256": "b2a5bcfcd355ac4a1c8fca6d5002894e43071efce1eb112ce4c0a4202e8330c1"
     },
     {
       "id": "270",
       "name": "难闻1",
       "path": "stickers/270_难闻1.gif",
-      "size": 1354413,
-      "sha256": "2df4003b9d5ce1f83274d611e5d11b07ac05eee2fc614570b392317a6f30fd28"
+      "size": 1315513,
+      "sha256": "a9d14c8559f22c9599cff7fc17b24e22b945f25b9e934670079fd148b8d93ac1"
     },
     {
       "id": "271",
       "name": "难闻2",
       "path": "stickers/271_难闻2.gif",
-      "size": 1655546,
-      "sha256": "8740268089e67b63c0d8f58b9eb994400aef8b3e4055e9d70b0fa0da44ae0014"
+      "size": 1612157,
+      "sha256": "a8157ce0073afcab08a12050fd42edb3d65efd74cd44383b4242a7f833a982bf"
     },
     {
       "id": "272",
       "name": "鼓掌1",
       "path": "stickers/272_鼓掌1.gif",
-      "size": 894507,
-      "sha256": "3cbd2b7c1a9dbe192a58475843dba0179e405aac710bede05222cc4110b73816"
+      "size": 869950,
+      "sha256": "22046b6336cd830f4f84128a1c602f3b42de2f6eefcea7d3c10d3acaa8f174ed"
     },
     {
       "id": "273",
       "name": "鼓掌2",
       "path": "stickers/273_鼓掌2.gif",
-      "size": 437823,
-      "sha256": "b52c6b8fbfdd7b4009d33157babb1d0a950e8f518581c892098a2c5202ead1ad"
+      "size": 439996,
+      "sha256": "b6d8d45e907cfb00848faf5e67b4c6368d80213939e9133475e2b01cdcb6b003"
     },
     {
       "id": "274",
       "name": "鼓掌3",
       "path": "stickers/274_鼓掌3.gif",
-      "size": 1106293,
-      "sha256": "7dc56f9af1510c05b1046f235f3ac605f3871e0d657b7575ca290f0df140cc25"
+      "size": 1067258,
+      "sha256": "bc8dab4405cd9103bca5dff787fa9b697c66352ef769c92c8a5c6ea358becbf6"
+    },
+    {
+      "id": "275",
+      "name": "圣诞帽_AstrBot举牌1",
+      "path": "stickers/275_圣诞帽_AstrBot举牌1.gif",
+      "size": 1440401,
+      "sha256": "d57a31c2f95c32675307eb2347f121271667e058b6c4afc9ac68cb9eff4c48f6"
+    },
+    {
+      "id": "276",
+      "name": "圣诞帽_摇铃",
+      "path": "stickers/276_圣诞帽_摇铃.gif",
+      "size": 604967,
+      "sha256": "962efcea78710d2336c89f71ff46d98fc819698a5e0f7b93847b90d54018ba74"
+    },
+    {
+      "id": "277",
+      "name": "圣诞帽_打招呼1",
+      "path": "stickers/277_圣诞帽_打招呼1.gif",
+      "size": 2631163,
+      "sha256": "e3044e1fad0c9f44c8c4a932d2b57a61ead770ff4e99fd94af75628a54a7d34b"
+    },
+    {
+      "id": "278",
+      "name": "圣诞帽_礼物1",
+      "path": "stickers/278_圣诞帽_礼物1.gif",
+      "size": 1834575,
+      "sha256": "cddbbe5e9fde73da6ddc604b20df7e5e8bbcdcb4a9e8755b91ef6f1a3a1a489d"
+    },
+    {
+      "id": "279",
+      "name": "圣诞帽_礼物2",
+      "path": "stickers/279_圣诞帽_礼物2.gif",
+      "size": 1394486,
+      "sha256": "3f73d472eac0b5ae4b4fb9f799d004cf04531d3d565f6224fc0a223b1369f259"
+    },
+    {
+      "id": "280",
+      "name": "圣诞帽_耶",
+      "path": "stickers/280_圣诞帽_耶.gif",
+      "size": 953430,
+      "sha256": "871251c2c2c23380d70d5d9378e510565a48ad8c00ad2c86766e83459d52e790"
+    },
+    {
+      "id": "281",
+      "name": "圣诞帽_吃(姜饼)",
+      "path": "stickers/281_圣诞帽_吃(姜饼).gif",
+      "size": 804575,
+      "sha256": "07f5652f92f6cd0a0b9b64490596c817b36b06fe7500e66c3081d2039ac7b598"
+    },
+    {
+      "id": "282",
+      "name": "圣诞帽_揉AstrBot双星",
+      "path": "stickers/282_圣诞帽_揉AstrBot双星.gif",
+      "size": 1288998,
+      "sha256": "c69240b8586fce690c7ce28a91255bdb47aaae477c8e98037d1c7b1a3ad750ec"
+    },
+    {
+      "id": "283",
+      "name": "圣诞帽_礼物4",
+      "path": "stickers/283_圣诞帽_礼物4.gif",
+      "size": 1788901,
+      "sha256": "7c8ffd8f6337804afcf16b93c1a8f43ce5d3fcaa59b27b0260556453c11ae00b"
+    },
+    {
+      "id": "284",
+      "name": "圣诞帽_礼物5",
+      "path": "stickers/284_圣诞帽_礼物5.gif",
+      "size": 2320721,
+      "sha256": "2142c6417e56c9de752bf200e1ac037d6adae2c919e7ac8e8d4b33b8969d4905"
+    },
+    {
+      "id": "285",
+      "name": "圣诞帽_爱心3",
+      "path": "stickers/285_圣诞帽_爱心3.gif",
+      "size": 1946290,
+      "sha256": "31bddab1ea6a2787561caa84373f4a4e09fdbee3278f7eff0ff64f9fa4f15eb1"
+    },
+    {
+      "id": "286",
+      "name": "圣诞帽_茶3",
+      "path": "stickers/286_圣诞帽_茶3.gif",
+      "size": 2757029,
+      "sha256": "49c76e7098daf1b31faace2b9f0efa1920e49379af79af8629d334b9165d8dc5"
+    },
+    {
+      "id": "287",
+      "name": "圣诞帽_干杯(香槟)",
+      "path": "stickers/287_圣诞帽_干杯(香槟).gif",
+      "size": 1910799,
+      "sha256": "c63da3554e50542d6dfd70d8cf303b744c596030bb0205e09de1865e7b65cc3f"
+    },
+    {
+      "id": "288",
+      "name": "圣诞帽_烟花棒1",
+      "path": "stickers/288_圣诞帽_烟花棒1.gif",
+      "size": 1470446,
+      "sha256": "5f64f8776413e7d4615770e6b04466990fd6751b48e7061423e72b4d62e6d090"
+    },
+    {
+      "id": "289",
+      "name": "圣诞帽_祈祷(祝福1)",
+      "path": "stickers/289_圣诞帽_祈祷(祝福1).gif",
+      "size": 746115,
+      "sha256": "32a0244efc6b29948e466854d258258009f5aa36e494f7a2956a8b554df7109b"
+    },
+    {
+      "id": "290",
+      "name": "圣诞帽_舒适(姜饼)",
+      "path": "stickers/290_圣诞帽_舒适(姜饼).gif",
+      "size": 983224,
+      "sha256": "ec93322ecb6e5d6e30c605dcb8f07e773251e13f1dcd8d6fbcc09d8b727fdcab"
     }
   ]
 }
